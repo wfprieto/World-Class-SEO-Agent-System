@@ -1,0 +1,3162 @@
+{
+  "schema_version": "1.0.0",
+  "record_type": "reference_pack_refresh",
+  "reviewed_on": "2026-12-10",
+  "repository": "wfprieto/World-Class-SEO-Agent-System",
+  "base_commit": "5e4d0383d5a4b98fc6abef17ac663a3e712a0491",
+  "incident": {
+    "repository": "wfprieto/World-Class-SEO-Agent-System",
+    "base_commit": "5e4d0383d5a4b98fc6abef17ac663a3e712a0491",
+    "maintenance_run": {
+      "id": 47789849262,
+      "url": "https://github.com/wfprieto/World-Class-SEO-Agent-System/actions/runs/47789849262",
+      "head_sha": "5e4d0383d5a4b98fc6abef17ac663a3e712a0491",
+      "conclusion": "failure",
+      "created_at": "2026-12-07T09:25:46Z",
+      "path": ".github/workflows/maintenance.yml",
+      "job_id": 146529089961,
+      "failed_step": "Validate knowledge freshness",
+      "remaining_steps": "dependency lock, repository operations/governance, comparative dispositions, architecture dispositions, and recurring-control tests skipped"
+    },
+    "logs_excerpt": "2026-12-07T09:26:09.3937232Z ##[group]Run python scripts/validate_reference_freshness.py\n2026-12-07T09:26:09.4482156Z Reference validation failed:\n2026-12-07T09:26:09.4482903Z - technical-search is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4483630Z - content-and-ai-search is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4484423Z - local-ecommerce-programmatic is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4485201Z - authority-spam-privacy is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4486038Z - experimentation-reporting-platforms is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4486880Z - technical-search-expanded is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4487637Z - content-quality-expanded is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4488390Z - local-maps-expanded is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4489066Z - ai-search-geo-expanded is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4489809Z - international-hreflang-expanded is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4490918Z - sxo-cro-expanded is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4491638Z - backlink-authority-expanded is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4492424Z - ecommerce-programmatic-expanded is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4493199Z - google-apis-expanded is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4493957Z - schema-rich-results-expanded is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4494750Z - head-metadata-expanded is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4495459Z - geo-aeo-sro-expanded is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4496153Z - legacy-checklist-triage is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4496926Z - crawl-budget-logfile-expanded is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4497802Z - framework-seo-implementation-expanded is stale by freshness policy (148 days)\n2026-12-07T09:26:09.4580438Z ##[error]Process completed with exit code 1.",
+    "retrieved_on": "2026-12-10",
+    "method": "GitHub connector GET of run, jobs, and job logs; local clone matches the reported head commit."
+  },
+  "operational_traceability": {
+    "control_id": "documentation-knowledge-truth",
+    "accountable_owner": "Repository maintainer",
+    "backup_status": "OWNER_ACTION_REQUIRED",
+    "backup_status_evidence": "Unchanged governance/repository-operations.json; no new provider verification of a backup was performed.",
+    "canonical_issue": "https://github.com/wfprieto/World-Class-SEO-Agent-System/issues/29",
+    "issue_status": "No issue changes made; status not reverified for this patch.",
+    "authorities_changed": [
+      "knowledge/reference-registry.json",
+      "20 quarterly reference packs"
+    ],
+    "evidence_classes": [
+      "official source review",
+      "local repository code observation",
+      "local automated validation"
+    ],
+    "external_action_status": "No push, branch creation, PR, issue comment, workflow rerun, merge, release or deployment performed on GitHub."
+  },
+  "verification_method": {
+    "source_review": "Read official pages and relevant sections using web retrieval, including redirect destinations; search-result snippets alone were not accepted.",
+    "evidence_limits": "Retrieval references identify review observations, not permanent archives. No source-page byte hashes or HTTP status codes are claimed. Reviewed guidance is paraphrased; local checks do not certify live provider integrations, ranking effects or remote CI.",
+    "digest_algorithm": "SHA-256 of the complete Markdown bytes after CRLF-to-LF replacement, identical to scripts/validate_reference_freshness.py. No trimming, BOM removal or Unicode normalization.",
+    "rule_record_scope": "Rule-update objects conform to the existing schema and summarize reviewed guidance. This patch does not promote new runtime rules or implement new provider API features. Deterministic promotion retains existing fixture, severity and rollback gates."
+  },
+  "scope": {
+    "expected_pack_count": 21,
+    "expected_entry_count": 68,
+    "refreshed_pack_ids": [
+      "technical-search",
+      "content-and-ai-search",
+      "local-ecommerce-programmatic",
+      "authority-spam-privacy",
+      "experimentation-reporting-platforms",
+      "technical-search-expanded",
+      "content-quality-expanded",
+      "local-maps-expanded",
+      "ai-search-geo-expanded",
+      "international-hreflang-expanded",
+      "sxo-cro-expanded",
+      "backlink-authority-expanded",
+      "ecommerce-programmatic-expanded",
+      "google-apis-expanded",
+      "schema-rich-results-expanded",
+      "head-metadata-expanded",
+      "geo-aeo-sro-expanded",
+      "legacy-checklist-triage",
+      "crawl-budget-logfile-expanded",
+      "framework-seo-implementation-expanded"
+    ],
+    "unchanged_pack_ids": [
+      "accessibility-media"
+    ],
+    "permitted_changed_paths": [
+      "knowledge/reference-packs/technical-search.md",
+      "knowledge/reference-packs/content-and-ai-search.md",
+      "knowledge/reference-packs/local-ecommerce-programmatic.md",
+      "knowledge/reference-packs/authority-spam-privacy.md",
+      "knowledge/reference-packs/experimentation-reporting-platforms.md",
+      "knowledge/reference-packs/technical-search-expanded.md",
+      "knowledge/reference-packs/content-quality-expanded.md",
+      "knowledge/reference-packs/local-maps-expanded.md",
+      "knowledge/reference-packs/ai-search-geo-expanded.md",
+      "knowledge/reference-packs/international-hreflang-expanded.md",
+      "knowledge/reference-packs/sxo-cro-expanded.md",
+      "knowledge/reference-packs/backlink-authority-expanded.md",
+      "knowledge/reference-packs/ecommerce-programmatic-expanded.md",
+      "knowledge/reference-packs/google-apis-expanded.md",
+      "knowledge/reference-packs/schema-rich-results-expanded.md",
+      "knowledge/reference-packs/head-metadata-expanded.md",
+      "knowledge/reference-packs/geo-aeo-sro-expanded.md",
+      "knowledge/reference-packs/legacy-checklist-triage.md",
+      "knowledge/reference-packs/crawl-budget-logfile-expanded.md",
+      "knowledge/reference-packs/framework-seo-implementation-expanded.md",
+      "knowledge/reference-registry.json",
+      "knowledge/reference-refresh-2026-12-10.json",
+      "docs/KNOWLEDGE-REFRESH-2026-12-10.md",
+      "tests/test_reference_provenance.py",
+      "tests/test_phase4_skill_reference_prompt_pack.py",
+      "tests/test_phase4_skills_and_references.py"
+    ]
+  },
+  "source_review_counts": {
+    "source_records": 79,
+    "unique_active_source_urls": 70,
+    "unique_original_quarterly_source_urls": 35
+  },
+  "sources": [
+    {
+      "id": "tech-javascript-basics",
+      "title": "JavaScript SEO basics",
+      "requested_url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+      "final_url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn957946815view0",
+        "turn624389730view0"
+      ],
+      "reviewed_guidance": "Original noindex can prevent rendering; navigation must expose crawlable href links.",
+      "used_by": [
+        "technical-search",
+        "technical-search-expanded"
+      ]
+    },
+    {
+      "id": "tech-robots-intro",
+      "title": "Robots.txt introduction",
+      "requested_url": "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+      "final_url": "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn957946815view1"
+      ],
+      "reviewed_guidance": "Robots controls crawl access, not guaranteed removal from Search.",
+      "used_by": [
+        "technical-search",
+        "technical-search-expanded",
+        "crawl-budget-logfile-expanded",
+        "framework-seo-implementation-expanded"
+      ]
+    },
+    {
+      "id": "tech-sitemap-overview",
+      "title": "Sitemap overview",
+      "requested_url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview",
+      "final_url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn957946815view2"
+      ],
+      "reviewed_guidance": "Sitemaps aid discovery without guaranteeing crawling or indexing.",
+      "used_by": [
+        "technical-search",
+        "technical-search-expanded",
+        "framework-seo-implementation-expanded"
+      ]
+    },
+    {
+      "id": "tech-canonicalization",
+      "title": "Canonicalization methods",
+      "requested_url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+      "final_url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn957946815view3",
+        "turn460516180view0"
+      ],
+      "reviewed_guidance": "Keep canonical signals consistent and align hreflang with an appropriate same-language canonical.",
+      "used_by": [
+        "technical-search",
+        "international-hreflang-expanded",
+        "head-metadata-expanded"
+      ]
+    },
+    {
+      "id": "tech-redirects",
+      "title": "Redirects and Google Search",
+      "requested_url": "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
+      "final_url": "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn957946815view4",
+        "turn693152535view1"
+      ],
+      "reviewed_guidance": "301 and 308 indicate permanent moves; temporary moves need appropriate temporary responses.",
+      "used_by": [
+        "technical-search"
+      ]
+    },
+    {
+      "id": "tech-localized-versions",
+      "title": "Localized versions",
+      "requested_url": "https://developers.google.com/search/docs/specialty/international/localized-versions",
+      "final_url": "https://developers.google.com/search/docs/specialty/international/localized-versions",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn957946815view5",
+        "turn624389730view2",
+        "turn693152535view0"
+      ],
+      "reviewed_guidance": "Equivalent implementation methods require supported locale values, self references, and reciprocal alternates.",
+      "used_by": [
+        "technical-search",
+        "international-hreflang-expanded"
+      ]
+    },
+    {
+      "id": "tech-structured-data-intro",
+      "title": "Structured data introduction",
+      "requested_url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+      "final_url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn957946815view6"
+      ],
+      "reviewed_guidance": "Reaffirms structured-data interpretation and feature-specific eligibility; syntax alone does not guarantee presentation.",
+      "used_by": [
+        "technical-search",
+        "framework-seo-implementation-expanded"
+      ]
+    },
+    {
+      "id": "tech-core-web-vitals-search",
+      "title": "Core Web Vitals and Search",
+      "requested_url": "https://developers.google.com/search/docs/appearance/core-web-vitals",
+      "final_url": "https://developers.google.com/search/docs/appearance/core-web-vitals",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn957946815view7"
+      ],
+      "reviewed_guidance": "Reaffirms LCP, INP, and CLS as user-experience metrics rather than a complete ranking explanation.",
+      "used_by": [
+        "technical-search",
+        "technical-search-expanded"
+      ]
+    },
+    {
+      "id": "tech-title-links",
+      "title": "Title links",
+      "requested_url": "https://developers.google.com/search/docs/appearance/title-link",
+      "final_url": "https://developers.google.com/search/docs/appearance/title-link",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn318013730view0",
+        "turn299020121view4"
+      ],
+      "reviewed_guidance": "No fixed title character limit; rendered title links can be truncated and use multiple signals.",
+      "used_by": [
+        "head-metadata-expanded"
+      ]
+    },
+    {
+      "id": "tech-snippets",
+      "title": "Snippets and meta descriptions",
+      "requested_url": "https://developers.google.com/search/docs/appearance/snippet",
+      "final_url": "https://developers.google.com/search/docs/appearance/snippet",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn318013730view1",
+        "turn460516180view1"
+      ],
+      "reviewed_guidance": "Snippets may vary with queries; description length has no fixed maximum imposed by Google.",
+      "used_by": [
+        "head-metadata-expanded"
+      ]
+    },
+    {
+      "id": "tech-viewport",
+      "title": "MDN viewport reference",
+      "requested_url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Viewport_meta_tag",
+      "final_url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn318013730view2",
+        "turn624389730view7",
+        "turn693152535view3"
+      ],
+      "reviewed_guidance": "Use device width and preserve user zoom for accessibility.",
+      "used_by": [
+        "head-metadata-expanded"
+      ]
+    },
+    {
+      "id": "tech-open-graph",
+      "title": "Open Graph protocol",
+      "requested_url": "https://ogp.me/",
+      "final_url": "https://ogp.me/",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn318013730view3",
+        "turn905330411view3"
+      ],
+      "reviewed_guidance": "Core properties include title, type, image and URL; image alt text describes the image.",
+      "used_by": [
+        "head-metadata-expanded"
+      ]
+    },
+    {
+      "id": "tech-crawl-budget",
+      "title": "Crawl-budget management",
+      "requested_url": "https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget",
+      "final_url": "https://developers.google.com/crawling/docs/crawl-budget",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn318013730view4",
+        "turn624389730view3"
+      ],
+      "reviewed_guidance": "Scale guidance is approximate; noindex does not avoid fetching and blocks do not automatically reallocate crawl capacity.",
+      "used_by": [
+        "crawl-budget-logfile-expanded"
+      ]
+    },
+    {
+      "id": "tech-search-console-start",
+      "title": "Get started with Search Console",
+      "requested_url": "https://developers.google.com/search/docs/monitor-debug/search-console-start",
+      "final_url": "https://developers.google.com/search/docs/monitor-debug/search-console-start",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn318013730view5"
+      ],
+      "reviewed_guidance": "Search Console supports evidence about crawling, indexing and Search performance.",
+      "used_by": [
+        "crawl-budget-logfile-expanded"
+      ]
+    },
+    {
+      "id": "tech-traffic-drops",
+      "title": "Traffic-drop investigation",
+      "requested_url": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+      "final_url": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn318013730view6",
+        "turn693152535view4"
+      ],
+      "reviewed_guidance": "Compare date periods and segment losses before attributing a decline to a technical change.",
+      "used_by": [
+        "crawl-budget-logfile-expanded"
+      ]
+    },
+    {
+      "id": "tech-nextjs-metadata",
+      "title": "Next.js generateMetadata",
+      "requested_url": "https://nextjs.org/docs/app/api-reference/functions/generate-metadata",
+      "final_url": "https://nextjs.org/docs/app/api-reference/functions/generate-metadata",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn318013730view7",
+        "turn624389730view4",
+        "turn299020121view7"
+      ],
+      "reviewed_guidance": "Current documentation distinguishes Server Component metadata exports, streaming behavior, and viewport APIs.",
+      "used_by": [
+        "framework-seo-implementation-expanded"
+      ]
+    },
+    {
+      "id": "tech-indexing-api",
+      "title": "Indexing API quickstart",
+      "requested_url": "https://developers.google.com/search/apis/indexing-api/v3/quickstart",
+      "final_url": "https://developers.google.com/search/apis/indexing-api/v3/quickstart",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn318013730view8"
+      ],
+      "reviewed_guidance": "API eligibility is limited to JobPosting or BroadcastEvent embedded in VideoObject; notification status is not ranking proof.",
+      "used_by": [
+        "framework-seo-implementation-expanded"
+      ]
+    },
+    {
+      "id": "tech-search-analytics-query",
+      "title": "Search Analytics query reference",
+      "requested_url": "https://developers.google.com/webmaster-tools/v1/searchanalytics/query",
+      "final_url": "https://developers.google.com/webmaster-tools/v1/searchanalytics/query",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn318013730view9",
+        "turn905330411view1",
+        "turn299020121view6",
+        "turn693152535search1"
+      ],
+      "reviewed_guidance": "Row and freshness constraints, Pacific dates, and new performance scope require explicit dataset identity.",
+      "used_by": [
+        "google-apis-expanded"
+      ]
+    },
+    {
+      "id": "tech-ga4-data-overview",
+      "title": "Analytics Data API overview",
+      "requested_url": "https://developers.google.com/analytics/devguides/reporting/data/v1",
+      "final_url": "https://developers.google.com/analytics/devguides/reporting/data/v1",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn318013730view10"
+      ],
+      "reviewed_guidance": "The Data API supports current Analytics report data rather than legacy Universal Analytics properties.",
+      "used_by": [
+        "google-apis-expanded"
+      ]
+    },
+    {
+      "id": "tech-pagespeed-api",
+      "title": "PageSpeed Insights API guide",
+      "requested_url": "https://developers.google.com/speed/docs/insights/v5/get-started",
+      "final_url": "https://developers.google.com/speed/docs/insights/v5/get-started",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn318013730view11",
+        "turn624389730view6"
+      ],
+      "reviewed_guidance": "Planned embedded CrUX removal is announced without a removal date; dedicated CrUX APIs are recommended.",
+      "used_by": [
+        "google-apis-expanded"
+      ]
+    },
+    {
+      "id": "tech-sitemap-build",
+      "title": "Build and submit a sitemap",
+      "requested_url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+      "final_url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn474208357view1",
+        "turn299020121view1",
+        "turn299020121view2",
+        "turn560845005view7"
+      ],
+      "reviewed_guidance": "Observe size, encoding, significant-update lastmod and timestamp-zone requirements; avoid curly quotes in XML.",
+      "used_by": [
+        "technical-search",
+        "framework-seo-implementation-expanded"
+      ]
+    },
+    {
+      "id": "tech-multilingual-sites",
+      "title": "Managing multilingual sites",
+      "requested_url": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites",
+      "final_url": "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn474208357view2",
+        "turn560845005view0"
+      ],
+      "reviewed_guidance": "Separate language URLs and selectable alternatives aid discovery; accented spelling is language-dependent.",
+      "used_by": [
+        "international-hreflang-expanded"
+      ]
+    },
+    {
+      "id": "tech-web-vitals",
+      "title": "Web Vitals",
+      "requested_url": "https://web.dev/articles/vitals",
+      "final_url": "https://web.dev/articles/vitals",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn474208357view3",
+        "turn905330411view2"
+      ],
+      "reviewed_guidance": "Good thresholds apply to all three metrics at the 75th percentile, segmented by device.",
+      "used_by": [
+        "technical-search"
+      ]
+    },
+    {
+      "id": "tech-ga4-quotas",
+      "title": "Data API quotas",
+      "requested_url": "https://developers.google.com/analytics/devguides/reporting/data/v1/quotas",
+      "final_url": "https://developers.google.com/analytics/devguides/reporting/data/v1/quotas",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn474208357view5"
+      ],
+      "reviewed_guidance": "Quota consumption varies with requests and query complexity; returnPropertyQuota exposes status.",
+      "used_by": [
+        "google-apis-expanded"
+      ]
+    },
+    {
+      "id": "tech-ga4-response-metadata",
+      "title": "Data API response metadata",
+      "requested_url": "https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/ResponseMetaData",
+      "final_url": "https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/ResponseMetaData",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn474208357view6",
+        "turn693152535view2"
+      ],
+      "reviewed_guidance": "Sampling, thresholding, aggregation, timezone and empty-report metadata must be interpreted separately.",
+      "used_by": [
+        "google-apis-expanded"
+      ]
+    },
+    {
+      "id": "tech-robots-meta",
+      "title": "Robots meta and HTTP header controls",
+      "requested_url": "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag",
+      "final_url": "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn474208357view7"
+      ],
+      "reviewed_guidance": "Robots directives in pages and headers require crawler access to be read.",
+      "used_by": [
+        "technical-search",
+        "head-metadata-expanded"
+      ]
+    },
+    {
+      "id": "tech-google-request-verification",
+      "title": "Verify Google crawler requests",
+      "requested_url": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot",
+      "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn905330411view0"
+      ],
+      "reviewed_guidance": "Use official IP information or validated DNS evidence; crawler and user-triggered fetch categories differ.",
+      "used_by": [
+        "crawl-budget-logfile-expanded"
+      ]
+    },
+    {
+      "id": "tech-crawl-error-troubleshooting",
+      "title": "Crawling-error troubleshooting",
+      "requested_url": "https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors",
+      "final_url": "https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn905330411view5",
+        "turn560845005view5",
+        "turn100918952view3"
+      ],
+      "reviewed_guidance": "Check redirect-hop robots rules; intentional deleted-page statuses differ from server or soft-404 failures.",
+      "used_by": [
+        "technical-search-expanded",
+        "crawl-budget-logfile-expanded"
+      ]
+    },
+    {
+      "id": "tech-crux-api",
+      "title": "CrUX API",
+      "requested_url": "https://developer.chrome.com/docs/crux/api",
+      "final_url": "https://developer.chrome.com/docs/crux/api",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn905330411view8",
+        "turn560845005view6"
+      ],
+      "reviewed_guidance": "Distinguish page/origin requests and collection windows; a 28-day period need not represent 28 days of observations.",
+      "used_by": [
+        "google-apis-expanded"
+      ]
+    },
+    {
+      "id": "tech-sitemap-indexes",
+      "title": "Sitemap index rules",
+      "requested_url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps",
+      "final_url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn560845005view1",
+        "turn100918952view0"
+      ],
+      "reviewed_guidance": "Sitemap indexes list individual sitemaps, not nested indexes.",
+      "used_by": [
+        "framework-seo-implementation-expanded"
+      ]
+    },
+    {
+      "id": "tech-gsc-ai-api-release",
+      "title": "Generative-AI and platform-property API release",
+      "requested_url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+      "final_url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn560845005view2",
+        "turn100918952view2",
+        "turn693152535search0"
+      ],
+      "reviewed_guidance": "December 9 release supports scoped AI metrics without query or position; platform history starts with verification.",
+      "used_by": [
+        "google-apis-expanded"
+      ]
+    },
+    {
+      "id": "tech-search-updates",
+      "title": "Search documentation change log",
+      "requested_url": "https://developers.google.com/search/updates",
+      "final_url": "https://developers.google.com/search/updates",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn474208357view0",
+        "turn299020121view0"
+      ],
+      "reviewed_guidance": "December 7 and November 27 entries corroborate recent sitemap, multilingual and crawling-troubleshooting documentation changes.",
+      "used_by": []
+    },
+    {
+      "id": "C01",
+      "title": "creating-helpful-content",
+      "requested_url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+      "final_url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn238195131view5",
+        "turn690681530view2"
+      ],
+      "reviewed_guidance": "Quality and trust, not arbitrary length or date changes.",
+      "used_by": [
+        "content-and-ai-search",
+        "content-quality-expanded",
+        "ai-search-geo-expanded",
+        "geo-aeo-sro-expanded",
+        "authority-spam-privacy",
+        "backlink-authority-expanded",
+        "legacy-checklist-triage"
+      ]
+    },
+    {
+      "id": "C02",
+      "title": "using-gen-ai-content",
+      "requested_url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
+      "final_url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn238195131view4"
+      ],
+      "reviewed_guidance": "Human accuracy review includes metadata and generated merchant content.",
+      "used_by": [
+        "content-and-ai-search",
+        "content-quality-expanded"
+      ]
+    },
+    {
+      "id": "C03",
+      "title": "ai-optimization-guide",
+      "requested_url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "final_url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn238195131view1",
+        "turn788228245view0",
+        "turn866915367view2"
+      ],
+      "reviewed_guidance": "Current eligibility and AI-search myth guidance.",
+      "used_by": [
+        "content-and-ai-search",
+        "ai-search-geo-expanded",
+        "geo-aeo-sro-expanded",
+        "legacy-checklist-triage"
+      ]
+    },
+    {
+      "id": "C04",
+      "title": "16908024?hl=en",
+      "requested_url": "https://support.google.com/webmasters/answer/16908024?hl=en",
+      "final_url": "https://support.google.com/webmasters/answer/16908024?hl=en",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn238195131view3"
+      ],
+      "reviewed_guidance": "Effective inherited AI inclusion setting and its scope.",
+      "used_by": [
+        "content-and-ai-search",
+        "ai-search-geo-expanded"
+      ]
+    },
+    {
+      "id": "C05",
+      "title": "organization",
+      "requested_url": "https://developers.google.com/search/docs/appearance/structured-data/organization",
+      "final_url": "https://developers.google.com/search/docs/appearance/structured-data/organization",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn601381841view1"
+      ],
+      "reviewed_guidance": "Organization identity and disambiguation.",
+      "used_by": [
+        "content-and-ai-search"
+      ]
+    },
+    {
+      "id": "C06",
+      "title": "spam-policies",
+      "requested_url": "https://developers.google.com/search/docs/essentials/spam-policies",
+      "final_url": "https://developers.google.com/search/docs/essentials/spam-policies",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn471406372view1",
+        "turn690681530view4",
+        "turn601381841view5"
+      ],
+      "reviewed_guidance": "Manipulative content, links, automated traffic and regional site-reputation treatment.",
+      "used_by": [
+        "content-quality-expanded",
+        "authority-spam-privacy",
+        "backlink-authority-expanded",
+        "legacy-checklist-triage"
+      ]
+    },
+    {
+      "id": "C07",
+      "title": "intro-structured-data",
+      "requested_url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+      "final_url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn471406372view0"
+      ],
+      "reviewed_guidance": "Visible-content consistency for markup.",
+      "used_by": [
+        "ai-search-geo-expanded"
+      ]
+    },
+    {
+      "id": "C08",
+      "title": "gen-ai-controls",
+      "requested_url": "https://developers.google.com/search/docs/fundamentals/gen-ai-controls",
+      "final_url": "https://developers.google.com/search/docs/fundamentals/gen-ai-controls",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn238195131view2",
+        "turn690681530view1"
+      ],
+      "reviewed_guidance": "Separate training, generative Search, preview and indexing controls.",
+      "used_by": [
+        "ai-search-geo-expanded"
+      ]
+    },
+    {
+      "id": "C09",
+      "title": "16984139",
+      "requested_url": "https://support.google.com/webmasters/answer/16984139",
+      "final_url": "https://support.google.com/webmasters/answer/16984139",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn788228245view1",
+        "turn866915367view0"
+      ],
+      "reviewed_guidance": "AI report scope, missing-report limitation, metrics and dimensions.",
+      "used_by": [
+        "ai-search-geo-expanded"
+      ]
+    },
+    {
+      "id": "C10",
+      "title": "bots",
+      "requested_url": "https://developers.openai.com/api/docs/bots",
+      "final_url": "https://developers.openai.com/api/docs/bots",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn788228245view2",
+        "turn933285103view0"
+      ],
+      "reviewed_guidance": "Independent search, training and user-triggered agents.",
+      "used_by": [
+        "geo-aeo-sro-expanded"
+      ]
+    },
+    {
+      "id": "C11",
+      "title": "perplexity-crawlers",
+      "requested_url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+      "final_url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn471406372view4"
+      ],
+      "reviewed_guidance": "Search crawler versus user-triggered fetcher; documented robot preferences.",
+      "used_by": [
+        "geo-aeo-sro-expanded"
+      ]
+    },
+    {
+      "id": "C12",
+      "title": "search-generative-ai-insights",
+      "requested_url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "final_url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn933285103view4",
+        "turn933285103view5"
+      ],
+      "reviewed_guidance": "December 1 release: clicks/CTR, staged grouped-query and share reporting.",
+      "used_by": [
+        "geo-aeo-sro-expanded"
+      ]
+    },
+    {
+      "id": "C13",
+      "title": "update-site-reputation-policy",
+      "requested_url": "https://developers.google.com/search/blog/2026/08/update-site-reputation-policy",
+      "final_url": "https://developers.google.com/search/blog/2026/08/update-site-reputation-policy",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn933285103view2"
+      ],
+      "reviewed_guidance": "Searcher-location distinction in EEA enforcement from August 30.",
+      "used_by": [
+        "authority-spam-privacy"
+      ]
+    },
+    {
+      "id": "C14",
+      "title": "6366371?hl=en",
+      "requested_url": "https://support.google.com/analytics/answer/6366371?hl=en",
+      "final_url": "https://support.google.com/analytics/answer/6366371?hl=en",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn788228245view5"
+      ],
+      "reviewed_guidance": "PII restrictions and limits of best-effort redaction.",
+      "used_by": [
+        "authority-spam-privacy"
+      ]
+    },
+    {
+      "id": "C15",
+      "title": "qualify-outbound-links",
+      "requested_url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links",
+      "final_url": "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn788228245view3"
+      ],
+      "reviewed_guidance": "Paid and user-contributed link qualification.",
+      "used_by": [
+        "backlink-authority-expanded"
+      ]
+    },
+    {
+      "id": "C16",
+      "title": "2648487?hl=en",
+      "requested_url": "https://support.google.com/webmasters/answer/2648487?hl=en",
+      "final_url": "https://support.google.com/webmasters/answer/2648487?hl=en",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn788228245view4"
+      ],
+      "reviewed_guidance": "Disavow conditions, risk, and replacement behavior.",
+      "used_by": [
+        "backlink-authority-expanded"
+      ]
+    },
+    {
+      "id": "C17",
+      "title": "third-party-seo",
+      "requested_url": "https://developers.google.com/search/docs/fundamentals/third-party-seo",
+      "final_url": "https://developers.google.com/search/docs/fundamentals/third-party-seo",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn728020076view0"
+      ],
+      "reviewed_guidance": "Provider predictions are not internal Google ranking information.",
+      "used_by": [
+        "backlink-authority-expanded",
+        "legacy-checklist-triage"
+      ]
+    },
+    {
+      "id": "C18",
+      "title": "seo-starter-guide",
+      "requested_url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "final_url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn471406372view2",
+        "turn866915367view1"
+      ],
+      "reviewed_guidance": "Unsupported meta-keywords and word-count rules.",
+      "used_by": [
+        "legacy-checklist-triage"
+      ]
+    },
+    {
+      "id": "C19",
+      "title": "",
+      "requested_url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+      "final_url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn471406372view3",
+        "turn866915367view3"
+      ],
+      "reviewed_guidance": "Versioned criteria and WCAG 3 draft status.",
+      "used_by": [
+        "legacy-checklist-triage"
+      ]
+    },
+    {
+      "id": "cm01",
+      "title": "Ecommerce SEO overview",
+      "requested_url": "https://developers.google.com/search/docs/specialty/ecommerce",
+      "final_url": "https://developers.google.com/search/docs/specialty/ecommerce",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn688378955view0"
+      ],
+      "reviewed_guidance": "Ecommerce discovery guidance spans data, navigation and URLs.",
+      "used_by": [
+        "local-ecommerce-programmatic",
+        "ecommerce-programmatic-expanded"
+      ]
+    },
+    {
+      "id": "cm02",
+      "title": "LocalBusiness structured data",
+      "requested_url": "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+      "final_url": "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn688378955view1"
+      ],
+      "reviewed_guidance": "Name and physical address are required feature properties.",
+      "used_by": [
+        "local-ecommerce-programmatic",
+        "local-maps-expanded"
+      ]
+    },
+    {
+      "id": "cm03",
+      "title": "Google Search spam policies",
+      "requested_url": "https://developers.google.com/search/docs/essentials/spam-policies",
+      "final_url": "https://developers.google.com/search/docs/essentials/spam-policies",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn688378955view2"
+      ],
+      "reviewed_guidance": "Doorway and scaled-content abuse remain prohibited.",
+      "used_by": [
+        "local-ecommerce-programmatic",
+        "ecommerce-programmatic-expanded"
+      ]
+    },
+    {
+      "id": "cm04",
+      "title": "Business Profile representation guidelines",
+      "requested_url": "https://support.google.com/business/answer/3038177",
+      "final_url": "https://support.google.com/business/answer/3038177",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn688378955view3"
+      ],
+      "reviewed_guidance": "Real-world identity and service-area eligibility govern profiles.",
+      "used_by": [
+        "local-ecommerce-programmatic",
+        "local-maps-expanded"
+      ]
+    },
+    {
+      "id": "cm05",
+      "title": "Product structured data overview",
+      "requested_url": "https://developers.google.com/search/docs/appearance/structured-data/product",
+      "final_url": "https://developers.google.com/search/docs/appearance/structured-data/product",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn688378955view4"
+      ],
+      "reviewed_guidance": "Merchant listings and product snippets have different use cases.",
+      "used_by": [
+        "local-ecommerce-programmatic",
+        "ecommerce-programmatic-expanded"
+      ]
+    },
+    {
+      "id": "cm06",
+      "title": "Structured data introduction",
+      "requested_url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+      "final_url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn688378955view5"
+      ],
+      "reviewed_guidance": "Markup communicates page meaning and can enable rich results.",
+      "used_by": [
+        "schema-rich-results-expanded"
+      ]
+    },
+    {
+      "id": "cm07",
+      "title": "Supported structured data gallery",
+      "requested_url": "https://developers.google.com/search/docs/appearance/structured-data/search-gallery",
+      "final_url": "https://developers.google.com/search/docs/appearance/structured-data/search-gallery",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn688378955view6"
+      ],
+      "reviewed_guidance": "Current Google feature support must be checked separately.",
+      "used_by": [
+        "schema-rich-results-expanded"
+      ]
+    },
+    {
+      "id": "cm08",
+      "title": "Structured data policies",
+      "requested_url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+      "final_url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn688378955view7"
+      ],
+      "reviewed_guidance": "Syntax success cannot certify quality compliance or appearance.",
+      "used_by": [
+        "schema-rich-results-expanded"
+      ]
+    },
+    {
+      "id": "cm09",
+      "title": "Search Console and Analytics comparison",
+      "requested_url": "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console",
+      "final_url": "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn470560506view0"
+      ],
+      "reviewed_guidance": "Clicks and sessions differ; attribution and scope need reconciliation.",
+      "used_by": [
+        "experimentation-reporting-platforms",
+        "sxo-cro-expanded"
+      ]
+    },
+    {
+      "id": "cm10",
+      "title": "Debugging Search traffic drops",
+      "requested_url": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+      "final_url": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn470560506view1"
+      ],
+      "reviewed_guidance": "Investigate measurement, technical faults, demand and ranking changes.",
+      "used_by": [
+        "experimentation-reporting-platforms"
+      ]
+    },
+    {
+      "id": "cm11",
+      "title": "SEO Starter Guide",
+      "requested_url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "final_url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn470560506view2"
+      ],
+      "reviewed_guidance": "Search changes have variable timing and no guaranteed outcome.",
+      "used_by": [
+        "experimentation-reporting-platforms",
+        "sxo-cro-expanded"
+      ]
+    },
+    {
+      "id": "cm12",
+      "title": "WCAG overview",
+      "requested_url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+      "final_url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn470560506view3"
+      ],
+      "reviewed_guidance": "WCAG success criteria define conformance across specified levels.",
+      "used_by": [
+        "sxo-cro-expanded"
+      ]
+    },
+    {
+      "id": "cm13",
+      "title": "Local ranking guidance",
+      "requested_url": "https://support.google.com/business/answer/7091",
+      "final_url": "https://support.google.com/business/answer/7091",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn311439611view0"
+      ],
+      "reviewed_guidance": "Relevance, distance and prominence inform local ranking.",
+      "used_by": [
+        "local-maps-expanded"
+      ]
+    },
+    {
+      "id": "cm14",
+      "title": "Maps prohibited content policy",
+      "requested_url": "https://support.google.com/contributionpolicy/answer/7400114",
+      "final_url": "https://support.google.com/contributionpolicy/answer/7400114",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn311439611view1"
+      ],
+      "reviewed_guidance": "Incentives, review gating and pressured reviews are prohibited.",
+      "used_by": [
+        "local-maps-expanded"
+      ]
+    },
+    {
+      "id": "cm15",
+      "title": "Product variants",
+      "requested_url": "https://developers.google.com/search/docs/appearance/structured-data/product-variants",
+      "final_url": "https://developers.google.com/search/docs/appearance/structured-data/product-variants",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn311439611view2"
+      ],
+      "reviewed_guidance": "Variant identity, URL selection and canonical rules are specified.",
+      "used_by": [
+        "ecommerce-programmatic-expanded"
+      ]
+    },
+    {
+      "id": "cm16",
+      "title": "Ecommerce navigation",
+      "requested_url": "https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure",
+      "final_url": "https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn311439611view3"
+      ],
+      "reviewed_guidance": "Crawlable navigation must expose products beyond search boxes.",
+      "used_by": [
+        "ecommerce-programmatic-expanded"
+      ]
+    },
+    {
+      "id": "cm17",
+      "title": "Pagination",
+      "requested_url": "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading",
+      "final_url": "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn311439611view4"
+      ],
+      "reviewed_guidance": "Sequence pages need unique URLs and individual canonicals.",
+      "used_by": [
+        "ecommerce-programmatic-expanded"
+      ]
+    },
+    {
+      "id": "cm19",
+      "title": "Review snippets",
+      "requested_url": "https://developers.google.com/search/docs/appearance/structured-data/review-snippet",
+      "final_url": "https://developers.google.com/search/docs/appearance/structured-data/review-snippet",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn134456221view0"
+      ],
+      "reviewed_guidance": "Self-controlled LocalBusiness reviews are ineligible for review stars.",
+      "used_by": [
+        "local-maps-expanded",
+        "schema-rich-results-expanded"
+      ]
+    },
+    {
+      "id": "cm20",
+      "title": "Google Search documentation updates",
+      "requested_url": "https://developers.google.com/search/docs/appearance/structured-data/faqpage",
+      "final_url": "https://developers.google.com/search/updates",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn904800914view1"
+      ],
+      "reviewed_guidance": "FAQ rich results ended May 7, 2026.",
+      "used_by": [
+        "schema-rich-results-expanded"
+      ]
+    },
+    {
+      "id": "cm21",
+      "title": "Search-compatible website testing",
+      "requested_url": "https://developers.google.com/search/docs/crawling-indexing/website-testing",
+      "final_url": "https://developers.google.com/search/docs/crawling-indexing/website-testing",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn134456221view2"
+      ],
+      "reviewed_guidance": "Avoid cloaking; use temporary redirects and canonical test variants.",
+      "used_by": [
+        "experimentation-reporting-platforms",
+        "sxo-cro-expanded"
+      ]
+    },
+    {
+      "id": "cm22",
+      "title": "WAI Easy Checks",
+      "requested_url": "https://www.w3.org/WAI/test-evaluate/preliminary/",
+      "final_url": "https://www.w3.org/WAI/test-evaluate/preliminary/",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn134456221view3"
+      ],
+      "reviewed_guidance": "Quick checks do not establish complete accessibility conformance.",
+      "used_by": [
+        "sxo-cro-expanded"
+      ],
+      "caveat": "Page links to a draft replacement; used current preliminary checks only, with explicit incomplete-assessment caveat."
+    },
+    {
+      "id": "cm23",
+      "title": "Generative AI performance report for Search",
+      "requested_url": "https://support.google.com/webmasters/answer/16984139",
+      "final_url": "https://support.google.com/webmasters/answer/16984139",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn134456221view4"
+      ],
+      "reviewed_guidance": "Dedicated metrics overlap Web totals; aggregation and missing values matter.",
+      "used_by": [
+        "experimentation-reporting-platforms"
+      ]
+    },
+    {
+      "id": "cm24",
+      "title": "Faceted navigation",
+      "requested_url": "https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation",
+      "final_url": "https://developers.google.com/crawling/docs/faceted-navigation",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn724585868view2"
+      ],
+      "reviewed_guidance": "Bound filter URLs and return 404 for nonsensical combinations.",
+      "used_by": [
+        "local-ecommerce-programmatic"
+      ]
+    },
+    {
+      "id": "cm25",
+      "title": "Merchant listing requirements",
+      "requested_url": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing",
+      "final_url": "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn702726251view1"
+      ],
+      "reviewed_guidance": "Merchant requirements differ from editorial product snippets.",
+      "used_by": [
+        "ecommerce-programmatic-expanded"
+      ]
+    },
+    {
+      "id": "cm26",
+      "title": "Merchant return policies",
+      "requested_url": "https://developers.google.com/search/docs/appearance/structured-data/return-policy",
+      "final_url": "https://developers.google.com/search/docs/appearance/structured-data/return-policy",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn702726251view2"
+      ],
+      "reviewed_guidance": "Organization policies may have product-specific Offer overrides.",
+      "used_by": [
+        "ecommerce-programmatic-expanded"
+      ]
+    },
+    {
+      "id": "cm27",
+      "title": "Product snippet requirements",
+      "requested_url": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet",
+      "final_url": "https://developers.google.com/search/docs/appearance/structured-data/product-snippet",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn702726251view3"
+      ],
+      "reviewed_guidance": "Product snippet requirements support non-purchase review contexts.",
+      "used_by": [
+        "ecommerce-programmatic-expanded"
+      ]
+    },
+    {
+      "id": "cm28",
+      "title": "December 1 generative AI reporting announcement",
+      "requested_url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "final_url": "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn724585868view0"
+      ],
+      "reviewed_guidance": "AI query groups and property groups have staged availability.",
+      "used_by": [
+        "experimentation-reporting-platforms"
+      ]
+    },
+    {
+      "id": "cm29",
+      "title": "Schema.org FAQPage",
+      "requested_url": "https://schema.org/FAQPage",
+      "final_url": "https://schema.org/FAQPage",
+      "retrieved_at": "2026-12-10",
+      "evidence_level": 1,
+      "source_kind": "official_primary",
+      "status": "reviewed",
+      "retrieval_refs": [
+        "turn724585868view1"
+      ],
+      "reviewed_guidance": "FAQPage remains a published Schema.org type.",
+      "used_by": [
+        "schema-rich-results-expanded"
+      ],
+      "caveat": "Page labels itself the development version; used only to establish the type is still published, not release-version compatibility."
+    }
+  ],
+  "source_transitions": [
+    {
+      "requested_url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Viewport_meta_tag",
+      "final_url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport",
+      "retrieved_at": "2026-12-10",
+      "retrieval_refs": [
+        "turn318013730view2",
+        "turn624389730view7",
+        "turn693152535view3"
+      ],
+      "status": "relevant_redirect",
+      "replacement_source_id": "tech-viewport",
+      "packs": [
+        "head-metadata-expanded"
+      ]
+    },
+    {
+      "requested_url": "https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget",
+      "final_url": "https://developers.google.com/crawling/docs/crawl-budget",
+      "retrieved_at": "2026-12-10",
+      "retrieval_refs": [
+        "turn318013730view4",
+        "turn624389730view3"
+      ],
+      "status": "relevant_redirect",
+      "replacement_source_id": "tech-crawl-budget",
+      "packs": [
+        "crawl-budget-logfile-expanded"
+      ]
+    },
+    {
+      "requested_url": "https://developers.google.com/search/docs/crawling-indexing/verifying-googlebot",
+      "final_url": "https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests",
+      "retrieved_at": "2026-12-10",
+      "retrieval_refs": [
+        "turn905330411view0"
+      ],
+      "status": "relevant_redirect",
+      "replacement_source_id": "tech-google-request-verification",
+      "packs": [
+        "crawl-budget-logfile-expanded"
+      ]
+    },
+    {
+      "requested_url": "https://developers.google.com/search/docs/appearance/ai-features",
+      "final_url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+      "retrieved_at": "2026-12-10",
+      "status": "relevant_redirect",
+      "decision": "Use current canonical guide; old indexed snippets can be stale.",
+      "replacement_source_id": "C03",
+      "packs": [
+        "content-and-ai-search",
+        "ai-search-geo-expanded",
+        "geo-aeo-sro-expanded"
+      ],
+      "retrieval_refs": [
+        "turn238195131view0"
+      ]
+    },
+    {
+      "requested_url": "https://help.openai.com/en/articles/12627856-publishers-and-developers-faq",
+      "final_url": "https://help.openai.com/en/articles/20001371-chatgpt-atlas-retirement",
+      "retrieved_at": "2026-12-10",
+      "status": "unrelated_redirect",
+      "decision": "Destination does not substantiate crawler guidance. Replace with directly reviewed official crawler documentation.",
+      "replacement_source_id": "C10",
+      "packs": [
+        "geo-aeo-sro-expanded"
+      ],
+      "retrieval_refs": [
+        "turn471406372view5"
+      ]
+    },
+    {
+      "requested_url": "https://developers.google.com/search/docs/appearance/structured-data/faqpage",
+      "final_url": "https://developers.google.com/search/updates",
+      "retrieved_at": "2026-12-10",
+      "retrieval_refs": [
+        "turn904800914view1"
+      ],
+      "status": "relevant_redirect",
+      "replacement_source_id": "cm20",
+      "packs": [
+        "schema-rich-results-expanded"
+      ]
+    },
+    {
+      "requested_url": "https://developers.google.com/search/docs/crawling-indexing/crawling-managing-faceted-navigation",
+      "final_url": "https://developers.google.com/crawling/docs/faceted-navigation",
+      "retrieved_at": "2026-12-10",
+      "retrieval_refs": [
+        "turn724585868view2"
+      ],
+      "status": "relevant_redirect",
+      "replacement_source_id": "cm24",
+      "packs": [
+        "local-ecommerce-programmatic"
+      ]
+    }
+  ],
+  "implementation_observations": [
+    {
+      "path": "integrations/google/gsc.py",
+      "base_commit": "5e4d0383d5a4b98fc6abef17ac663a3e712a0491",
+      "evidence_level": 1,
+      "observation": "query ignores unknown keyword arguments, constructs the request without scope, and rejects webMultimodal via _ALLOWED_SEARCH_TYPES.",
+      "consequence": "Do not label this adapter's existing output AI-only. Any new provider reporting support needs a separate implementation and validation; current allowlists stay intact."
+    }
+  ],
+  "packs": [
+    {
+      "id": "technical-search",
+      "path": "knowledge/reference-packs/technical-search.md",
+      "owner": "SEO Technical Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "1f652a9e89abb97da357e13851ed48047771f3b2370f239a92807f2f8dc15eee",
+      "content_sha256": "fffb64e19355a37f351935318a337d3be34b51af2a766db8bbe7ecc4a552fd75",
+      "primary_sources": [
+        "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+        "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+        "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview",
+        "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+        "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
+        "https://developers.google.com/search/docs/specialty/international/localized-versions",
+        "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+        "https://developers.google.com/search/docs/appearance/core-web-vitals",
+        "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag",
+        "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+        "https://web.dev/articles/vitals"
+      ],
+      "source_ids": [
+        "tech-javascript-basics",
+        "tech-robots-intro",
+        "tech-sitemap-overview",
+        "tech-canonicalization",
+        "tech-redirects",
+        "tech-localized-versions",
+        "tech-structured-data-intro",
+        "tech-core-web-vitals-search",
+        "tech-robots-meta",
+        "tech-sitemap-build",
+        "tech-web-vitals"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+          "disposition": "reviewed",
+          "source_id": "tech-javascript-basics",
+          "observed_destination": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+          "disposition": "reviewed",
+          "source_id": "tech-robots-intro",
+          "observed_destination": "https://developers.google.com/search/docs/crawling-indexing/robots/intro"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview",
+          "disposition": "reviewed",
+          "source_id": "tech-sitemap-overview",
+          "observed_destination": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+          "disposition": "reviewed",
+          "source_id": "tech-canonicalization",
+          "observed_destination": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
+          "disposition": "reviewed",
+          "source_id": "tech-redirects",
+          "observed_destination": "https://developers.google.com/search/docs/crawling-indexing/301-redirects"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/specialty/international/localized-versions",
+          "disposition": "reviewed",
+          "source_id": "tech-localized-versions",
+          "observed_destination": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+          "disposition": "reviewed",
+          "source_id": "tech-structured-data-intro",
+          "observed_destination": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals",
+          "disposition": "reviewed",
+          "source_id": "tech-core-web-vitals-search",
+          "observed_destination": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ],
+      "preserved_anchors": [
+        "crawling-indexing",
+        "javascript-rendering",
+        "robots-sitemaps",
+        "canonicals-redirects",
+        "hreflang-localization",
+        "structured-data",
+        "core-web-vitals"
+      ],
+      "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+      "substantive_changes": [
+        "Adds initial-noindex/rendering and crawlable-navigation failure cases.",
+        "Adds sitemap timestamp-zone and significant-update rules.",
+        "Makes canonical signal hierarchy, redirect choice, and percentile-based Core Web Vitals checks explicit."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-technical-search",
+        "version": "1.0.0",
+        "target_agent": "SEO Technical Agent",
+        "rule_type": "Enforce_New_Standard",
+        "source_type": "Official",
+        "source_url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+        "confidence": "High",
+        "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Adds initial-noindex/rendering and crawlable-navigation failure cases. Adds sitemap timestamp-zone and significant-update rules. Makes canonical signal hierarchy, redirect choice, and percentile-based Core Web Vitals checks explicit. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "content-and-ai-search",
+      "path": "knowledge/reference-packs/content-and-ai-search.md",
+      "owner": "SEO Copywriter/Content Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "ec2d6c3dfef11f6f35d33338fb882a767cba2da6838c53dab9321f502b68310a",
+      "content_sha256": "1b4a89842f353065f4dd2330f13191948346fc39846bf839e4f44f9c25cabb62",
+      "primary_sources": [
+        "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+        "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        "https://support.google.com/webmasters/answer/16908024?hl=en",
+        "https://developers.google.com/search/docs/appearance/structured-data/organization"
+      ],
+      "source_ids": [
+        "C01",
+        "C02",
+        "C03",
+        "C04",
+        "C05"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "disposition": "reviewed",
+          "source_id": "C01",
+          "observed_destination": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
+          "disposition": "reviewed",
+          "source_id": "C02",
+          "observed_destination": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/appearance/ai-features",
+          "disposition": "relevant_redirect",
+          "source_id": "C03",
+          "observed_destination": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+          "replacement_url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        }
+      ],
+      "preserved_anchors": [
+        "content-quality",
+        "eeat-ymyl",
+        "generative-ai-content",
+        "ai-features",
+        "entities-knowledge-graph"
+      ],
+      "old_context": "Broad quality and AI principles lacked an operational review contract.",
+      "substantive_changes": [
+        "Add metadata review, AI setting verification and organization-identity checks."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-content-and-ai-search",
+        "version": "1.0.0",
+        "target_agent": "SEO Copywriter/Content Agent",
+        "rule_type": "Enforce_New_Standard",
+        "source_type": "Official",
+        "source_url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+        "confidence": "High",
+        "old_context": "Broad quality and AI principles lacked an operational review contract.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Add metadata review, AI setting verification and organization-identity checks. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "local-ecommerce-programmatic",
+      "path": "knowledge/reference-packs/local-ecommerce-programmatic.md",
+      "owner": "SEO E-commerce Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "aeb371a3c45133bf1eeff19646c04fea67b445dccbdd3107b4effae4a07b063c",
+      "content_sha256": "18e64ded777ad4c744b490e4e1aea8abdfc59cae0366ff0b54d75897c1fbc7b2",
+      "primary_sources": [
+        "https://developers.google.com/search/docs/specialty/ecommerce",
+        "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+        "https://developers.google.com/search/docs/essentials/spam-policies",
+        "https://support.google.com/business/answer/3038177",
+        "https://developers.google.com/search/docs/appearance/structured-data/product",
+        "https://developers.google.com/crawling/docs/faceted-navigation"
+      ],
+      "source_ids": [
+        "cm01",
+        "cm02",
+        "cm03",
+        "cm04",
+        "cm05",
+        "cm24"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://developers.google.com/search/docs/specialty/ecommerce",
+          "disposition": "reviewed",
+          "source_id": "cm01",
+          "observed_destination": "https://developers.google.com/search/docs/specialty/ecommerce"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+          "disposition": "reviewed",
+          "source_id": "cm02",
+          "observed_destination": "https://developers.google.com/search/docs/appearance/structured-data/local-business"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+          "disposition": "reviewed",
+          "source_id": "cm03",
+          "observed_destination": "https://developers.google.com/search/docs/essentials/spam-policies"
+        }
+      ],
+      "preserved_anchors": [
+        "local-seo",
+        "ecommerce-merchant",
+        "programmatic-seo",
+        "faceted-navigation"
+      ],
+      "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+      "substantive_changes": [
+        "Separate LocalBusiness feature requirements from Business Profile eligibility and private-address decisions.",
+        "Distinguish product snippets from merchant listings and preserve page/feed evidence boundaries.",
+        "Add pilot-and-rollback programmatic gates and bounded facet handling."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-local-ecommerce-programmatic",
+        "version": "1.0.0",
+        "target_agent": "SEO E-commerce Agent",
+        "rule_type": "Enforce_New_Standard",
+        "source_type": "Official",
+        "source_url": "https://developers.google.com/search/docs/specialty/ecommerce",
+        "confidence": "High",
+        "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Separate LocalBusiness feature requirements from Business Profile eligibility and private-address decisions. Distinguish product snippets from merchant listings and preserve page/feed evidence boundaries. Add pilot-and-rollback programmatic gates and bounded facet handling. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "authority-spam-privacy",
+      "path": "knowledge/reference-packs/authority-spam-privacy.md",
+      "owner": "SEO Compliance & Legal Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "2a5c9c33432779b6634a2d29cccd5df745ae5adac320c43950e1d5a52ab02955",
+      "content_sha256": "0b054e3b37752fbc486c2ed60f0f6cce6a5f809d5697ef06a7a663b0c3fb0438",
+      "primary_sources": [
+        "https://developers.google.com/search/docs/essentials/spam-policies",
+        "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+        "https://developers.google.com/search/blog/2026/08/update-site-reputation-policy",
+        "https://support.google.com/analytics/answer/6366371?hl=en"
+      ],
+      "source_ids": [
+        "C06",
+        "C01",
+        "C13",
+        "C14"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+          "disposition": "reviewed",
+          "source_id": "C06",
+          "observed_destination": "https://developers.google.com/search/docs/essentials/spam-policies"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "disposition": "reviewed",
+          "source_id": "C01",
+          "observed_destination": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        }
+      ],
+      "preserved_anchors": [
+        "backlinks-spam",
+        "site-reputation-abuse",
+        "privacy-consent",
+        "claims-compliance"
+      ],
+      "old_context": "Broad policy/privacy cautions lacked current regional and data-leak guidance.",
+      "substantive_changes": [
+        "Add EEA treatment, payload privacy checks and evidence-led escalation."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-authority-spam-privacy",
+        "version": "1.0.0",
+        "target_agent": "SEO Compliance & Legal Agent",
+        "rule_type": "Enforce_New_Standard",
+        "source_type": "Official",
+        "source_url": "https://developers.google.com/search/docs/essentials/spam-policies",
+        "confidence": "High",
+        "old_context": "Broad policy/privacy cautions lacked current regional and data-leak guidance.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Add EEA treatment, payload privacy checks and evidence-led escalation. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "experimentation-reporting-platforms",
+      "path": "knowledge/reference-packs/experimentation-reporting-platforms.md",
+      "owner": "SEO Research and Development Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "caa9d886903aa9f55404cdc6ed47e93b3de2a99cf1a3ce50c1c8ce1e0a3156ab",
+      "content_sha256": "648173494ee179799fd49a45ff678b8fca2c325705d87bd8b1f9b1ed06617494",
+      "primary_sources": [
+        "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console",
+        "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://developers.google.com/search/docs/crawling-indexing/website-testing",
+        "https://support.google.com/webmasters/answer/16984139",
+        "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+      ],
+      "source_ids": [
+        "cm09",
+        "cm10",
+        "cm11",
+        "cm21",
+        "cm23",
+        "cm28"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console",
+          "disposition": "reviewed",
+          "source_id": "cm09",
+          "observed_destination": "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+          "disposition": "reviewed",
+          "source_id": "cm10",
+          "observed_destination": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+          "disposition": "reviewed",
+          "source_id": "cm11",
+          "observed_destination": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+        }
+      ],
+      "preserved_anchors": [
+        "experimentation",
+        "reporting-forecasting",
+        "api-limitations",
+        "cms-frameworks",
+        "drift-observability"
+      ],
+      "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+      "substantive_changes": [
+        "Add separate generative AI reporting, double-count avoidance, aggregation and missing-value handling.",
+        "Add staged AI query groups and impression-share availability.",
+        "Add Search-compatible experiment controls and API-pack cross-reference without implying adapter implementation."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-experimentation-reporting-platforms",
+        "version": "1.0.0",
+        "target_agent": "SEO Research and Development Agent",
+        "rule_type": "Measurement_Update",
+        "source_type": "Official",
+        "source_url": "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console",
+        "confidence": "High",
+        "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Add separate generative AI reporting, double-count avoidance, aggregation and missing-value handling. Add staged AI query groups and impression-share availability. Add Search-compatible experiment controls and API-pack cross-reference without implying adapter implementation. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "technical-search-expanded",
+      "path": "knowledge/reference-packs/technical-search-expanded.md",
+      "owner": "SEO Technical Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "93056d953dd558cefe4f11ba17a2b24f7580875f57a51483a6c37925666d2f02",
+      "content_sha256": "72ecc49a8ba0a36d9d12902d79e308bff34c99a0323c1b73b8cd29ad15bd33b9",
+      "primary_sources": [
+        "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+        "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+        "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview",
+        "https://developers.google.com/search/docs/appearance/core-web-vitals",
+        "https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors"
+      ],
+      "source_ids": [
+        "tech-javascript-basics",
+        "tech-robots-intro",
+        "tech-sitemap-overview",
+        "tech-core-web-vitals-search",
+        "tech-crawl-error-troubleshooting"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+          "disposition": "reviewed",
+          "source_id": "tech-javascript-basics",
+          "observed_destination": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+          "disposition": "reviewed",
+          "source_id": "tech-robots-intro",
+          "observed_destination": "https://developers.google.com/search/docs/crawling-indexing/robots/intro"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview",
+          "disposition": "reviewed",
+          "source_id": "tech-sitemap-overview",
+          "observed_destination": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/appearance/core-web-vitals",
+          "disposition": "reviewed",
+          "source_id": "tech-core-web-vitals-search",
+          "observed_destination": "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        }
+      ],
+      "preserved_anchors": [
+        "technical-triage-sequence",
+        "technical-fix-priority"
+      ],
+      "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+      "substantive_changes": [
+        "Adds redirect-hop robots diagnosis.",
+        "Turns triage into an ordered evidence sequence and requires representative acceptance checks and rollback conditions."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-technical-search-expanded",
+        "version": "1.0.0",
+        "target_agent": "SEO Technical Agent",
+        "rule_type": "Enforce_New_Standard",
+        "source_type": "Official",
+        "source_url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
+        "confidence": "High",
+        "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Adds redirect-hop robots diagnosis. Turns triage into an ordered evidence sequence and requires representative acceptance checks and rollback conditions. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "content-quality-expanded",
+      "path": "knowledge/reference-packs/content-quality-expanded.md",
+      "owner": "SEO Copywriter/Content Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "22f9373ec86105281f9aa8c79c46d3c1929ba907a60e72bcecbccd9759afc8ce",
+      "content_sha256": "435d096436fc1895bde2739be3b7f88a7ee4d2082f6679f351823529804b755b",
+      "primary_sources": [
+        "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+        "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
+        "https://developers.google.com/search/docs/essentials/spam-policies"
+      ],
+      "source_ids": [
+        "C01",
+        "C02",
+        "C06"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "disposition": "reviewed",
+          "source_id": "C01",
+          "observed_destination": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
+          "disposition": "reviewed",
+          "source_id": "C02",
+          "observed_destination": "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+          "disposition": "reviewed",
+          "source_id": "C06",
+          "observed_destination": "https://developers.google.com/search/docs/essentials/spam-policies"
+        }
+      ],
+      "preserved_anchors": [
+        "information-gain",
+        "public-copy-quality"
+      ],
+      "old_context": "General originality and copy-quality expectations.",
+      "substantive_changes": [
+        "Add batch contribution review and rendered-claim approval checks."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-content-quality-expanded",
+        "version": "1.0.0",
+        "target_agent": "SEO Copywriter/Content Agent",
+        "rule_type": "Enforce_New_Standard",
+        "source_type": "Official",
+        "source_url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+        "confidence": "High",
+        "old_context": "General originality and copy-quality expectations.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Add batch contribution review and rendered-claim approval checks. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "local-maps-expanded",
+      "path": "knowledge/reference-packs/local-maps-expanded.md",
+      "owner": "Local SEO Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "eca2fcf4ad2084bce4b6c74ccbb0189509481455c94aa085279bcdcdba1af838",
+      "content_sha256": "6fc73de35f9b86170cf2635574380af7a80cde8b734fb9313bd4939f10600e2f",
+      "primary_sources": [
+        "https://support.google.com/business/answer/3038177",
+        "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+        "https://support.google.com/business/answer/7091",
+        "https://support.google.com/contributionpolicy/answer/7400114",
+        "https://developers.google.com/search/docs/appearance/structured-data/review-snippet"
+      ],
+      "source_ids": [
+        "cm04",
+        "cm02",
+        "cm13",
+        "cm14",
+        "cm19"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://support.google.com/business/answer/3038177",
+          "disposition": "reviewed",
+          "source_id": "cm04",
+          "observed_destination": "https://support.google.com/business/answer/3038177"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+          "disposition": "reviewed",
+          "source_id": "cm02",
+          "observed_destination": "https://developers.google.com/search/docs/appearance/structured-data/local-business"
+        }
+      ],
+      "preserved_anchors": [
+        "local-eligibility",
+        "local-page-proof"
+      ],
+      "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+      "substantive_changes": [
+        "Add real location, co-working and service-area eligibility evidence.",
+        "Explicitly exclude review gating, incentives, pressured text and staff review quotas.",
+        "Separate relevance/distance/prominence from controllable data quality and prohibit self-serving review-star promises."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-local-maps-expanded",
+        "version": "1.0.0",
+        "target_agent": "Local SEO Agent",
+        "rule_type": "Enforce_New_Standard",
+        "source_type": "Official",
+        "source_url": "https://support.google.com/business/answer/3038177",
+        "confidence": "High",
+        "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Add real location, co-working and service-area eligibility evidence. Explicitly exclude review gating, incentives, pressured text and staff review quotas. Separate relevance/distance/prominence from controllable data quality and prohibit self-serving review-star promises. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "ai-search-geo-expanded",
+      "path": "knowledge/reference-packs/ai-search-geo-expanded.md",
+      "owner": "GEO / AIO Optimization Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "b87cb4da61ea974565a7f2c25896490c67fd686aa1e2dfbe4e9ee29cb739e723",
+      "content_sha256": "b8f4de30db8f3a98e99f74ffd2611a7a2e32d310f62f2b669fc8bebb4937a0af",
+      "primary_sources": [
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+        "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+        "https://support.google.com/webmasters/answer/16908024?hl=en",
+        "https://developers.google.com/search/docs/fundamentals/gen-ai-controls",
+        "https://support.google.com/webmasters/answer/16984139"
+      ],
+      "source_ids": [
+        "C03",
+        "C01",
+        "C07",
+        "C04",
+        "C08",
+        "C09"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://developers.google.com/search/docs/appearance/ai-features",
+          "disposition": "relevant_redirect",
+          "source_id": "C03",
+          "observed_destination": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+          "replacement_url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "disposition": "reviewed",
+          "source_id": "C01",
+          "observed_destination": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+          "disposition": "reviewed",
+          "source_id": "C07",
+          "observed_destination": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
+        }
+      ],
+      "preserved_anchors": [
+        "ai-citation-readiness",
+        "entity-answer-structure"
+      ],
+      "old_context": "Generic citation readiness lacked current platform control and reporting details.",
+      "substantive_changes": [
+        "Inspect effective AI setting, separate controls and use scoped first-party measurements."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-ai-search-geo-expanded",
+        "version": "1.0.0",
+        "target_agent": "GEO / AIO Optimization Agent",
+        "rule_type": "Enforce_New_Standard",
+        "source_type": "Official",
+        "source_url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        "confidence": "High",
+        "old_context": "Generic citation readiness lacked current platform control and reporting details.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Inspect effective AI setting, separate controls and use scoped first-party measurements. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "international-hreflang-expanded",
+      "path": "knowledge/reference-packs/international-hreflang-expanded.md",
+      "owner": "International & Multilingual SEO Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "c226cd41974b548f58ae3eaf16d440f0f885122abd4f79a59d4a0d0960c6653d",
+      "content_sha256": "85ef3afb4ec16b1654277c7947ef751839b119a3508c7c9f8aa1159e16f67857",
+      "primary_sources": [
+        "https://developers.google.com/search/docs/specialty/international/localized-versions",
+        "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+        "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites"
+      ],
+      "source_ids": [
+        "tech-localized-versions",
+        "tech-canonicalization",
+        "tech-multilingual-sites"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://developers.google.com/search/docs/specialty/international/localized-versions",
+          "disposition": "reviewed",
+          "source_id": "tech-localized-versions",
+          "observed_destination": "https://developers.google.com/search/docs/specialty/international/localized-versions"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+          "disposition": "reviewed",
+          "source_id": "tech-canonicalization",
+          "observed_destination": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"
+        }
+      ],
+      "preserved_anchors": [
+        "hreflang-cluster-integrity",
+        "localization-quality"
+      ],
+      "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+      "substantive_changes": [
+        "Clarifies equivalent hreflang delivery methods, supported codes, canonical alignment and fallback selection.",
+        "Adds selectable language URLs and language-aware accented spelling guidance."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-international-hreflang-expanded",
+        "version": "1.0.0",
+        "target_agent": "International & Multilingual SEO Agent",
+        "rule_type": "Enforce_New_Standard",
+        "source_type": "Official",
+        "source_url": "https://developers.google.com/search/docs/specialty/international/localized-versions",
+        "confidence": "High",
+        "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Clarifies equivalent hreflang delivery methods, supported codes, canonical alignment and fallback selection. Adds selectable language URLs and language-aware accented spelling guidance. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "sxo-cro-expanded",
+      "path": "knowledge/reference-packs/sxo-cro-expanded.md",
+      "owner": "SEO CRO Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "4920adde6d46a1e4f493ae23ba21669a9a68bde34ee886da5b95060e5144ff1e",
+      "content_sha256": "1cd2f64e8be93d1cfeee0a21c53eecd7e9c22776785e253afc8a5927fdeca0e9",
+      "primary_sources": [
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console",
+        "https://www.w3.org/WAI/standards-guidelines/wcag/",
+        "https://developers.google.com/search/docs/crawling-indexing/website-testing",
+        "https://www.w3.org/WAI/test-evaluate/preliminary/"
+      ],
+      "source_ids": [
+        "cm11",
+        "cm09",
+        "cm12",
+        "cm21",
+        "cm22"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+          "disposition": "reviewed",
+          "source_id": "cm11",
+          "observed_destination": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console",
+          "disposition": "reviewed",
+          "source_id": "cm09",
+          "observed_destination": "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console"
+        },
+        {
+          "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+          "disposition": "reviewed",
+          "source_id": "cm12",
+          "observed_destination": "https://www.w3.org/WAI/standards-guidelines/wcag/"
+        }
+      ],
+      "preserved_anchors": [
+        "intent-to-action-match",
+        "seo-cro-measurement"
+      ],
+      "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+      "substantive_changes": [
+        "Separate quick accessibility checks from scoped WCAG conformance evaluation.",
+        "Add experiment safeguards and qualified-action validation.",
+        "Require compatible measurement denominators, stable event definitions and uncertainty."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-sxo-cro-expanded",
+        "version": "1.0.0",
+        "target_agent": "SEO CRO Agent",
+        "rule_type": "Measurement_Update",
+        "source_type": "Official",
+        "source_url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "confidence": "High",
+        "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Separate quick accessibility checks from scoped WCAG conformance evaluation. Add experiment safeguards and qualified-action validation. Require compatible measurement denominators, stable event definitions and uncertainty. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "backlink-authority-expanded",
+      "path": "knowledge/reference-packs/backlink-authority-expanded.md",
+      "owner": "Digital PR & Programmatic Link Outreach Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "cda06bee61132a6418309a98fdcc0b33470bacdde19c9986004716f207cdfdc7",
+      "content_sha256": "140a8dc3739c968e5956af92ed006a442bb230a2399ab574d6ca23b643fffa75",
+      "primary_sources": [
+        "https://developers.google.com/search/docs/essentials/spam-policies",
+        "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+        "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links",
+        "https://support.google.com/webmasters/answer/2648487?hl=en",
+        "https://developers.google.com/search/docs/fundamentals/third-party-seo"
+      ],
+      "source_ids": [
+        "C06",
+        "C01",
+        "C15",
+        "C16",
+        "C17"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+          "disposition": "reviewed",
+          "source_id": "C06",
+          "observed_destination": "https://developers.google.com/search/docs/essentials/spam-policies"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "disposition": "reviewed",
+          "source_id": "C01",
+          "observed_destination": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        }
+      ],
+      "preserved_anchors": [
+        "earned-authority",
+        "defensive-link-review"
+      ],
+      "old_context": "Earned-link and defensive-review principles lacked specific decision thresholds.",
+      "substantive_changes": [
+        "Add link qualification, disavow criteria and explicit change approval."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-backlink-authority-expanded",
+        "version": "1.0.0",
+        "target_agent": "Digital PR & Programmatic Link Outreach Agent",
+        "rule_type": "Enforce_New_Standard",
+        "source_type": "Official",
+        "source_url": "https://developers.google.com/search/docs/essentials/spam-policies",
+        "confidence": "High",
+        "old_context": "Earned-link and defensive-review principles lacked specific decision thresholds.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Add link qualification, disavow criteria and explicit change approval. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "ecommerce-programmatic-expanded",
+      "path": "knowledge/reference-packs/ecommerce-programmatic-expanded.md",
+      "owner": "SEO E-commerce Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "f42c3b4cbc84864f9d4f65b72f6d9eb01ad539c9e93b97fb425679adea77c0e0",
+      "content_sha256": "647fb5e078c6c8ce0dcc0d15e1e7e7f976a52a5d20871bda2d74a70095189e98",
+      "primary_sources": [
+        "https://developers.google.com/search/docs/specialty/ecommerce",
+        "https://developers.google.com/search/docs/appearance/structured-data/product",
+        "https://developers.google.com/search/docs/essentials/spam-policies",
+        "https://developers.google.com/search/docs/appearance/structured-data/product-variants",
+        "https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure",
+        "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading",
+        "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing",
+        "https://developers.google.com/search/docs/appearance/structured-data/return-policy",
+        "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
+      ],
+      "source_ids": [
+        "cm01",
+        "cm05",
+        "cm03",
+        "cm15",
+        "cm16",
+        "cm17",
+        "cm25",
+        "cm26",
+        "cm27"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://developers.google.com/search/docs/specialty/ecommerce",
+          "disposition": "reviewed",
+          "source_id": "cm01",
+          "observed_destination": "https://developers.google.com/search/docs/specialty/ecommerce"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/product",
+          "disposition": "reviewed",
+          "source_id": "cm05",
+          "observed_destination": "https://developers.google.com/search/docs/appearance/structured-data/product"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+          "disposition": "reviewed",
+          "source_id": "cm03",
+          "observed_destination": "https://developers.google.com/search/docs/essentials/spam-policies"
+        }
+      ],
+      "preserved_anchors": [
+        "template-uniqueness",
+        "merchant-data-consistency"
+      ],
+      "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+      "substantive_changes": [
+        "Add crawlable category/product discovery and per-page pagination canonicals.",
+        "Add variant identifiers, directly selectable URLs and single-page versus multi-page canonical distinction.",
+        "Expand consistent product/feed/return-policy validation without invented merchant facts."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-ecommerce-programmatic-expanded",
+        "version": "1.0.0",
+        "target_agent": "SEO E-commerce Agent",
+        "rule_type": "Enforce_New_Standard",
+        "source_type": "Official",
+        "source_url": "https://developers.google.com/search/docs/specialty/ecommerce",
+        "confidence": "High",
+        "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Add crawlable category/product discovery and per-page pagination canonicals. Add variant identifiers, directly selectable URLs and single-page versus multi-page canonical distinction. Expand consistent product/feed/return-policy validation without invented merchant facts. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "google-apis-expanded",
+      "path": "knowledge/reference-packs/google-apis-expanded.md",
+      "owner": "SEO Diagnostic Infrastructure Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "20e5ae4ecad6026ed27258d5fa74390988985a48a6d9d5485750dfcc9e455f8f",
+      "content_sha256": "0038af6dec1529937d14e36178a5519183a1eb4bb1ce668a2b6493cb10655386",
+      "primary_sources": [
+        "https://developers.google.com/webmaster-tools/v1/searchanalytics/query",
+        "https://developers.google.com/analytics/devguides/reporting/data/v1",
+        "https://developers.google.com/speed/docs/insights/v5/get-started",
+        "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+        "https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/ResponseMetaData",
+        "https://developers.google.com/analytics/devguides/reporting/data/v1/quotas",
+        "https://developer.chrome.com/docs/crux/api"
+      ],
+      "source_ids": [
+        "tech-search-analytics-query",
+        "tech-ga4-data-overview",
+        "tech-pagespeed-api",
+        "tech-gsc-ai-api-release",
+        "tech-ga4-response-metadata",
+        "tech-ga4-quotas",
+        "tech-crux-api"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://developers.google.com/webmaster-tools/v1/searchanalytics/query",
+          "disposition": "reviewed",
+          "source_id": "tech-search-analytics-query",
+          "observed_destination": "https://developers.google.com/webmaster-tools/v1/searchanalytics/query"
+        },
+        {
+          "url": "https://developers.google.com/analytics/devguides/reporting/data/v1",
+          "disposition": "reviewed",
+          "source_id": "tech-ga4-data-overview",
+          "observed_destination": "https://developers.google.com/analytics/devguides/reporting/data/v1"
+        },
+        {
+          "url": "https://developers.google.com/speed/docs/insights/v5/get-started",
+          "disposition": "reviewed",
+          "source_id": "tech-pagespeed-api",
+          "observed_destination": "https://developers.google.com/speed/docs/insights/v5/get-started"
+        }
+      ],
+      "preserved_anchors": [
+        "api-scope-and-sampling",
+        "diagnostic-join-rules"
+      ],
+      "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+      "substantive_changes": [
+        "Adds December 9 generative-AI scope and platform-property reporting, unsupported dimensions and history boundaries.",
+        "Records current repository adapter limitation: scope ignored and webMultimodal unsupported.",
+        "Distinguishes GSC row/freshness limits, GA4 response metadata and quotas, PSI lab diagnostics and dedicated CrUX field-data scope."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-google-apis-expanded",
+        "version": "1.0.0",
+        "target_agent": "SEO Diagnostic Infrastructure Agent",
+        "rule_type": "Measurement_Update",
+        "source_type": "Official",
+        "source_url": "https://developers.google.com/webmaster-tools/v1/searchanalytics/query",
+        "confidence": "High",
+        "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Adds December 9 generative-AI scope and platform-property reporting, unsupported dimensions and history boundaries. Records current repository adapter limitation: scope ignored and webMultimodal unsupported. Distinguishes GSC row/freshness limits, GA4 response metadata and quotas, PSI lab diagnostics and dedicated CrUX field-data scope. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "schema-rich-results-expanded",
+      "path": "knowledge/reference-packs/schema-rich-results-expanded.md",
+      "owner": "Senior SEO Engineer Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "4ee96c9fec5ccf90bd144df4ad72e946b9d3e8995fa156117ce47e07c44dd2d5",
+      "content_sha256": "e7ae9c2b3669a4b18226e0b85b18b1f22510eb22e1db4d93627c2fc91a966b94",
+      "primary_sources": [
+        "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+        "https://developers.google.com/search/docs/appearance/structured-data/search-gallery",
+        "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+        "https://developers.google.com/search/docs/appearance/structured-data/review-snippet",
+        "https://developers.google.com/search/updates",
+        "https://schema.org/FAQPage"
+      ],
+      "source_ids": [
+        "cm06",
+        "cm07",
+        "cm08",
+        "cm19",
+        "cm20",
+        "cm29"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+          "disposition": "reviewed",
+          "source_id": "cm06",
+          "observed_destination": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/search-gallery",
+          "disposition": "reviewed",
+          "source_id": "cm07",
+          "observed_destination": "https://developers.google.com/search/docs/appearance/structured-data/search-gallery"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+          "disposition": "reviewed",
+          "source_id": "cm08",
+          "observed_destination": "https://developers.google.com/search/docs/appearance/structured-data/sd-policies"
+        }
+      ],
+      "preserved_anchors": [
+        "schema-eligibility",
+        "rich-result-validation"
+      ],
+      "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+      "substantive_changes": [
+        "Correct the claim that JSON-LD alone is necessary by recognizing supported alternative formats.",
+        "Record FAQ rich-result retirement separately from Schema.org vocabulary validity.",
+        "Require feature support, policy review and observed deployment evidence separately."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-schema-rich-results-expanded",
+        "version": "1.0.0",
+        "target_agent": "Senior SEO Engineer Agent",
+        "rule_type": "Deprecation",
+        "source_type": "Official",
+        "source_url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+        "confidence": "High",
+        "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Correct the claim that JSON-LD alone is necessary by recognizing supported alternative formats. Record FAQ rich-result retirement separately from Schema.org vocabulary validity. Require feature support, policy review and observed deployment evidence separately. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "head-metadata-expanded",
+      "path": "knowledge/reference-packs/head-metadata-expanded.md",
+      "owner": "SEO Technical Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "cec54a5fe8e9c379aac01317a5cb2e7b18e06d6ce8a7d2d42b1722baa747afb4",
+      "content_sha256": "c8b47cf19f0af91f18097a2661f691e29ebe0f89117bbd857a870aa882e52a41",
+      "primary_sources": [
+        "https://developers.google.com/search/docs/appearance/title-link",
+        "https://developers.google.com/search/docs/appearance/snippet",
+        "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+        "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport",
+        "https://ogp.me/",
+        "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag"
+      ],
+      "source_ids": [
+        "tech-title-links",
+        "tech-snippets",
+        "tech-canonicalization",
+        "tech-viewport",
+        "tech-open-graph",
+        "tech-robots-meta"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://developers.google.com/search/docs/appearance/title-link",
+          "disposition": "reviewed",
+          "source_id": "tech-title-links",
+          "observed_destination": "https://developers.google.com/search/docs/appearance/title-link"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/appearance/snippet",
+          "disposition": "reviewed",
+          "source_id": "tech-snippets",
+          "observed_destination": "https://developers.google.com/search/docs/appearance/snippet"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+          "disposition": "reviewed",
+          "source_id": "tech-canonicalization",
+          "observed_destination": "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"
+        },
+        {
+          "url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Viewport_meta_tag",
+          "disposition": "relevant_redirect",
+          "source_id": "tech-viewport",
+          "observed_destination": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport",
+          "replacement_url": "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport"
+        },
+        {
+          "url": "https://ogp.me/",
+          "disposition": "reviewed",
+          "source_id": "tech-open-graph",
+          "observed_destination": "https://ogp.me/"
+        }
+      ],
+      "preserved_anchors": [
+        "minimum-head-evidence",
+        "snippet-and-title-quality",
+        "head-social-preview",
+        "head-deprecated-noise"
+      ],
+      "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+      "substantive_changes": [
+        "Updates migrated MDN viewport URL.",
+        "Separates response-header, streamed and rendered metadata evidence.",
+        "Replaces rigid title/description length assumptions with documented truncation behavior and adds concrete Open Graph checks."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-head-metadata-expanded",
+        "version": "1.0.0",
+        "target_agent": "SEO Technical Agent",
+        "rule_type": "Enforce_New_Standard",
+        "source_type": "Official",
+        "source_url": "https://developers.google.com/search/docs/appearance/title-link",
+        "confidence": "High",
+        "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Updates migrated MDN viewport URL. Separates response-header, streamed and rendered metadata evidence. Replaces rigid title/description length assumptions with documented truncation behavior and adds concrete Open Graph checks. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "geo-aeo-sro-expanded",
+      "path": "knowledge/reference-packs/geo-aeo-sro-expanded.md",
+      "owner": "GEO / AIO Optimization Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "1e60d796d441653d3f58e470c9f78156b1f24813147825a007ef1920c0e65fb1",
+      "content_sha256": "ec029bc1761e70c4492eeddc5dbed1976ed963eceace071a3c75ca41089aaabe",
+      "primary_sources": [
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+        "https://developers.openai.com/api/docs/bots",
+        "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+        "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
+      ],
+      "source_ids": [
+        "C03",
+        "C01",
+        "C10",
+        "C11",
+        "C12"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://developers.google.com/search/docs/appearance/ai-features",
+          "disposition": "relevant_redirect",
+          "source_id": "C03",
+          "observed_destination": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+          "replacement_url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "disposition": "reviewed",
+          "source_id": "C01",
+          "observed_destination": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        },
+        {
+          "url": "https://help.openai.com/en/articles/12627856-publishers-and-developers-faq",
+          "disposition": "unrelated_redirect",
+          "source_id": "C10",
+          "observed_destination": "https://help.openai.com/en/articles/20001371-chatgpt-atlas-retirement",
+          "replacement_url": "https://developers.openai.com/api/docs/bots"
+        },
+        {
+          "url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+          "disposition": "reviewed",
+          "source_id": "C11",
+          "observed_destination": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"
+        }
+      ],
+      "preserved_anchors": [
+        "sro-evidence-pipeline",
+        "aeo-readiness-checks",
+        "ai-visibility-observation-contract",
+        "citation-opportunity-ethics"
+      ],
+      "old_context": "Publisher FAQ source drift and broad cross-platform observation guidance.",
+      "substantive_changes": [
+        "Replace unrelated FAQ destination; distinguish crawler purposes and qualify grouped-query metrics."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-geo-aeo-sro-expanded",
+        "version": "1.0.0",
+        "target_agent": "GEO / AIO Optimization Agent",
+        "rule_type": "Enforce_New_Standard",
+        "source_type": "Official",
+        "source_url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        "confidence": "High",
+        "old_context": "Publisher FAQ source drift and broad cross-platform observation guidance.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Replace unrelated FAQ destination; distinguish crawler purposes and qualify grouped-query metrics. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "legacy-checklist-triage",
+      "path": "knowledge/reference-packs/legacy-checklist-triage.md",
+      "owner": "SEO Research and Development Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "0e4ba0f8a9af2dba7311fe2e49da6f3a07681027e887a74a322a3745386a7b7e",
+      "content_sha256": "7e247c6c5f300ffcc6ea66df59a97c6eb8d0b5534b0a3f43ed47edf7b5cbc95b",
+      "primary_sources": [
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+        "https://developers.google.com/search/docs/essentials/spam-policies",
+        "https://www.w3.org/WAI/standards-guidelines/wcag/",
+        "https://developers.google.com/search/docs/fundamentals/third-party-seo",
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
+      ],
+      "source_ids": [
+        "C18",
+        "C01",
+        "C06",
+        "C19",
+        "C17",
+        "C03"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+          "disposition": "reviewed",
+          "source_id": "C18",
+          "observed_destination": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+          "disposition": "reviewed",
+          "source_id": "C01",
+          "observed_destination": "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/essentials/spam-policies",
+          "disposition": "reviewed",
+          "source_id": "C06",
+          "observed_destination": "https://developers.google.com/search/docs/essentials/spam-policies"
+        },
+        {
+          "url": "https://www.w3.org/WAI/standards-guidelines/wcag/",
+          "disposition": "reviewed",
+          "source_id": "C19",
+          "observed_destination": "https://www.w3.org/WAI/standards-guidelines/wcag/"
+        }
+      ],
+      "preserved_anchors": [
+        "checklist-status-taxonomy",
+        "checklist-rule-promotion-gate",
+        "checklist-advisory-use"
+      ],
+      "old_context": "Status taxonomy had no current examples or redirect-review rule.",
+      "substantive_changes": [
+        "Reject unsupported blockers and require relevant source content for rule promotion."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-legacy-checklist-triage",
+        "version": "1.0.0",
+        "target_agent": "SEO Research and Development Agent",
+        "rule_type": "Enforce_New_Standard",
+        "source_type": "Official",
+        "source_url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "confidence": "High",
+        "old_context": "Status taxonomy had no current examples or redirect-review rule.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Reject unsupported blockers and require relevant source content for rule promotion. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "crawl-budget-logfile-expanded",
+      "path": "knowledge/reference-packs/crawl-budget-logfile-expanded.md",
+      "owner": "SEO Diagnostic Infrastructure Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "230e015db701ee1bb84b7f89b51b9183ac0550794fe65efae6c3b9d2acf4d51d",
+      "content_sha256": "6bec2b238650dd3bb2415324f2affb997a8abfea8cd723b7b2d34a36200df27c",
+      "primary_sources": [
+        "https://developers.google.com/crawling/docs/crawl-budget",
+        "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+        "https://developers.google.com/search/docs/monitor-debug/search-console-start",
+        "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+        "https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests",
+        "https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors"
+      ],
+      "source_ids": [
+        "tech-crawl-budget",
+        "tech-robots-intro",
+        "tech-search-console-start",
+        "tech-traffic-drops",
+        "tech-google-request-verification",
+        "tech-crawl-error-troubleshooting"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget",
+          "disposition": "relevant_redirect",
+          "source_id": "tech-crawl-budget",
+          "observed_destination": "https://developers.google.com/crawling/docs/crawl-budget",
+          "replacement_url": "https://developers.google.com/crawling/docs/crawl-budget"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+          "disposition": "reviewed",
+          "source_id": "tech-robots-intro",
+          "observed_destination": "https://developers.google.com/search/docs/crawling-indexing/robots/intro"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/monitor-debug/search-console-start",
+          "disposition": "reviewed",
+          "source_id": "tech-search-console-start",
+          "observed_destination": "https://developers.google.com/search/docs/monitor-debug/search-console-start"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+          "disposition": "reviewed",
+          "source_id": "tech-traffic-drops",
+          "observed_destination": "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+        }
+      ],
+      "preserved_anchors": [
+        "crawl-budget-materiality",
+        "logfile-bot-analysis",
+        "crawl-waste-patterns",
+        "crawl-priority-map"
+      ],
+      "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+      "substantive_changes": [
+        "Updates moved Google crawl-budget URL.",
+        "Clarifies verified Google request categories and evidence requirements.",
+        "Distinguishes expected 404/410 responses from soft-404 or server failures and avoids false crawl-budget claims."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-crawl-budget-logfile-expanded",
+        "version": "1.0.0",
+        "target_agent": "SEO Diagnostic Infrastructure Agent",
+        "rule_type": "Enforce_New_Standard",
+        "source_type": "Official",
+        "source_url": "https://developers.google.com/crawling/docs/crawl-budget",
+        "confidence": "High",
+        "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Updates moved Google crawl-budget URL. Clarifies verified Google request categories and evidence requirements. Distinguishes expected 404/410 responses from soft-404 or server failures and avoids false crawl-budget claims. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    },
+    {
+      "id": "framework-seo-implementation-expanded",
+      "path": "knowledge/reference-packs/framework-seo-implementation-expanded.md",
+      "owner": "Senior SEO Engineer Agent",
+      "freshness_class": "quarterly",
+      "previous_verified_at": "2026-07-12",
+      "verified_at": "2026-12-10",
+      "review_status": "completed",
+      "before_content_sha256": "ab37ca98112bbfa666c0d3562caa5e9cb383022a4a123a644ebb453b0638d107",
+      "content_sha256": "8401dc5e3a948861a4e8d64ff2d548feb67cfdd021958084b2503d258da7e15a",
+      "primary_sources": [
+        "https://nextjs.org/docs/app/api-reference/functions/generate-metadata",
+        "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+        "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview",
+        "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+        "https://developers.google.com/search/apis/indexing-api/v3/quickstart",
+        "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+        "https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps"
+      ],
+      "source_ids": [
+        "tech-nextjs-metadata",
+        "tech-structured-data-intro",
+        "tech-sitemap-overview",
+        "tech-robots-intro",
+        "tech-indexing-api",
+        "tech-sitemap-build",
+        "tech-sitemap-indexes"
+      ],
+      "previous_source_reviews": [
+        {
+          "url": "https://nextjs.org/docs/app/api-reference/functions/generate-metadata",
+          "disposition": "reviewed",
+          "source_id": "tech-nextjs-metadata",
+          "observed_destination": "https://nextjs.org/docs/app/api-reference/functions/generate-metadata"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+          "disposition": "reviewed",
+          "source_id": "tech-structured-data-intro",
+          "observed_destination": "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview",
+          "disposition": "reviewed",
+          "source_id": "tech-sitemap-overview",
+          "observed_destination": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview"
+        },
+        {
+          "url": "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
+          "disposition": "reviewed",
+          "source_id": "tech-robots-intro",
+          "observed_destination": "https://developers.google.com/search/docs/crawling-indexing/robots/intro"
+        },
+        {
+          "url": "https://developers.google.com/search/apis/indexing-api/v3/quickstart",
+          "disposition": "reviewed",
+          "source_id": "tech-indexing-api",
+          "observed_destination": "https://developers.google.com/search/apis/indexing-api/v3/quickstart"
+        }
+      ],
+      "preserved_anchors": [
+        "framework-metadata-boundary",
+        "structured-data-component-gate",
+        "sitemap-generation-patterns",
+        "adapter-hardening-patterns"
+      ],
+      "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+      "substantive_changes": [
+        "Adds version-sensitive Next.js metadata export, streaming and viewport guidance.",
+        "Adds sitemap size/encoding and no-nested-index checks.",
+        "States exact Indexing API content eligibility and preserves credential, budget, URL-safety and approval gates."
+      ],
+      "rule_update": {
+        "rule_id": "reference-review-20261210-framework-seo-implementation-expanded",
+        "version": "1.0.0",
+        "target_agent": "Senior SEO Engineer Agent",
+        "rule_type": "Enforce_New_Standard",
+        "source_type": "Official",
+        "source_url": "https://nextjs.org/docs/app/api-reference/functions/generate-metadata",
+        "confidence": "High",
+        "old_context": "The July 12 pack contained broad principles without the source-specific operating detail in this review.",
+        "new_instruction": "Verify the cited platform requirements before applying this pack. Adds version-sensitive Next.js metadata export, streaming and viewport guidance. Adds sitemap size/encoding and no-nested-index checks. States exact Indexing API content eligibility and preserves credential, budget, URL-safety and approval gates. Keep site-specific operating recommendations labeled ANALYSIS.",
+        "validation_check": "Inspect the cited requirement and its platform scope; preserve the listed anchors and safeguards; verify the normalized pack digest and run the existing reference validator and provenance tests.",
+        "review_date": "2027-03-10"
+      }
+    }
+  ],
+  "protected_files_sha256_raw": {
+    "scripts/validate_reference_freshness.py": "faed590f4c8a6c0270308cf201d671b7723f10b6ce96aaa0dd064edc5e43357e",
+    ".github/workflows/maintenance.yml": "aa231e9d360e11edf42f9209c21f091b4d10741103553b900cd1a15013be2034",
+    ".github/workflows/validate.yml": "18ee4899e6abc9685636b53bb9857484b2c6791d0e0a4059967f243dc7fbfbda",
+    "governance/github-controls.json": "97dc606ffb8a897b6701e931d6579a91a182dd2be8ff10a3cbf1cb854940a35d",
+    "governance/repository-operations.json": "b66a557204aef8921e46507ac6cacafb6856c09e8906ce7fa1cfde9a1390ddf7",
+    "knowledge/reference-packs/accessibility-media.md": "951c0327e69f2a4b822db4d58408cc9794780e52aa6e1647e5b0f34eab6e0e87",
+    "skills/skill-catalog.json": "5fdfbc38b1d1444074ec03fe2dc70e20df021d50b44ebdb73f2de6c004cba53d",
+    "requirements-dev.txt": "85710f813a32b99426d93be54561ea26af6a87aafc89d17ad838250bd2cc300c",
+    "requirements-browser.txt": "d4dc552aa71d78ad78f501088c7821c2f4af07a9ae947e6687007cb72e05f0b0",
+    "integrations/google/gsc.py": "532c4eca1f9f5f53a84455c1600ea74bc939d1c732fbd5f01f38488174e6fb35"
+  },
+  "refresh_schedule": {
+    "recommended_next_review": "2027-03-10",
+    "recommendation_class": "ANALYSIS",
+    "quarterly_window_days_unchanged": 140,
+    "last_valid_date_if_unmodified": "2027-04-29",
+    "first_stale_date_if_unmodified": "2027-04-30",
+    "scheduled_workflow_changed": false
+  },
+  "rollback": {
+    "trigger": "Incorrect guidance, unsupported source attribution, broken anchors, hash mismatch, or regression in a required check.",
+    "uncommitted_patch": "In an otherwise clean review checkout, first run git apply --reverse --check on the exact patch; reverse it only if the check passes.",
+    "after_merge": "Revert only the approved knowledge-refresh commit in a new reviewed change; retain failure evidence and follow the issue-29 operational runbook.",
+    "stop": "Do not extend freshness windows, suppress failures, reset global dates, remove source-integrity checks or bypass current provider/approval boundaries."
+  },
+  "independent_review": {
+    "source_and_content_review": "Content/AI and commerce/measurement researchers cross-reviewed one another’s packs against primary sources; two wording precision corrections were applied.",
+    "structural_and_test_review": "Technical reviewer independently checked all 20 pack diffs, 64 refreshed anchors, unchanged owners/classes, live-date versus synthetic fixture tests, and byte-identical freshness/workflow safeguards.",
+    "review_scope_limit": "Agent source and code review is not a GitHub human approval or exact-commit CI certification."
+  },
+  "validation_summary": {
+    "as_of": "2026-12-10",
+    "knowledge_status": "PASS_LOCAL",
+    "reference_validator": "68 entries across 21 packs",
+    "focused_test_count": 48,
+    "scheduled_regression_test_count": 221,
+    "scheduled_static_validators": {
+      "passed": 10,
+      "failed": 1,
+      "failure_script": "scripts/validate_repository_operations.py",
+      "errors": [
+        "repository-governance next_action_due is overdue: 2026-11-29",
+        "documentation-knowledge-truth next_action_due is overdue: 2026-11-29",
+        "certification-supply-chain next_action_due is overdue: 2026-11-29",
+        "runtime-evidence-integrity next_action_due is overdue: 2026-11-29"
+      ]
+    },
+    "failure_present_at_base": true,
+    "operations_authority_changed": false,
+    "full_maintenance_status": "NOT_GREEN: pre-existing overdue operational reviews preserved",
+    "remote_ci_run_performed": false,
+    "main_ref_readback": "5e4d0383d5a4b98fc6abef17ac663a3e712a0491",
+    "full_powershell_matrix_and_live_provider_checks": "Not run in this local patch review"
+  }
+}

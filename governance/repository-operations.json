@@ -41,7 +41,7 @@
       "threshold": "Zero impossible human approvals; exact-head repository-certification, resolved threads, squash-only merge, and linear history remain enforced",
       "rollback_trigger": "Required certification, thread resolution, squash-only merge, linear history, deletion protection, or force-push protection weakens.",
       "rollback_procedure": "Restore the versioned solo-maintainer ruleset contract and reopen issue #27 before another merge.",
-      "next_action_due": "2026-11-29",
+      "next_action_due": "2026-12-14",
       "closure_evidence": {"status": "VERIFIED", "refs": ["https://github.com/wfprieto/World-Class-SEO-Agent-System/pull/24", "https://github.com/wfprieto/World-Class-SEO-Agent-System/rules/18955880"]},
       "blocker": null
     },
@@ -83,7 +83,7 @@
       "threshold": "Zero overdue repository-controlled freshness obligations",
       "rollback_trigger": "A freshness, dependency, or governance check regresses after maintenance.",
       "rollback_procedure": "Revert the maintenance change, preserve the failing evidence, and reopen issue #29.",
-      "next_action_due": "2026-11-29",
+      "next_action_due": "2026-12-14",
       "closure_evidence": {"status": "NOT_REQUIRED", "refs": []},
       "blocker": null
     },
@@ -125,7 +125,7 @@
       "threshold": "Zero uncovered critical paths",
       "rollback_trigger": "A documented recovery action is destructive, incomplete, or cannot restore the last good state.",
       "rollback_procedure": "Revert the runbook change and keep issue #31 open until a safe recovery rehearsal passes.",
-      "next_action_due": "2026-11-29",
+      "next_action_due": "2026-12-14",
       "closure_evidence": {"status": "NOT_REQUIRED", "refs": []},
       "blocker": null
     },
@@ -146,7 +146,7 @@
       "threshold": "Zero bypassed required paths at the exact reviewed commit",
       "rollback_trigger": "A required certification path is bypassed or its evidence becomes non-reproducible.",
       "rollback_procedure": "Restore the last passing certification contract and reopen issue #32.",
-      "next_action_due": "2026-11-29",
+      "next_action_due": "2026-12-14",
       "closure_evidence": {"status": "NOT_REQUIRED", "refs": []},
       "blocker": null
     }

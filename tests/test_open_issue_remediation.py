@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import shlex
 import shutil
 from pathlib import Path
 
@@ -107,3 +108,14 @@ def test_unknown_fields_fail_closed(tmp_path: Path) -> None:
         lambda payload: payload["issues"][0].update({"pretend_complete": True}),
     )
     assert any("Additional properties are not allowed" in error for error in errors)
+
+
+def test_issue_32_checks_each_canonical_agent_output() -> None:
+    contract = json.loads((ROOT / "governance/open-issue-remediation.json").read_text(encoding="utf-8"))
+    issue = next(item for item in contract["issues"] if item["number"] == 32)
+    prefix = ["python", "scripts/validate_evidence_binding.py"]
+    commands = [shlex.split(line) for line in issue["acceptance_commands"]]
+    bindings = [args for args in commands if args[:2] == prefix]
+    examples = sorted((ROOT / "examples").glob("*/agent-output.json"))
+    assert examples
+    assert sorted(bindings) == [prefix + [path.relative_to(ROOT).as_posix()] for path in examples]

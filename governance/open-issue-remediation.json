@@ -98,7 +98,7 @@
       "objective": "Continuously preserve runtime, evidence binding, schema compatibility, generated reports, and certification receipts.",
       "scope_boundary": "Deterministic repository artifacts and schemas; external truth and provider outcomes require separate evidence.",
       "deliverables": ["Schema mutation coverage", "Evidence-binding mutation coverage", "Report and receipt reproducibility"],
-      "acceptance_commands": ["python scripts/validate_schema_examples.py", "python scripts/validate_evidence_binding.py", "python scripts/validate_specialist_depth.py --mutations", "python scripts/validate_capability_certification.py", "python scripts/run_security_mutation_checks.py"],
+      "acceptance_commands": ["python scripts/validate_schema_examples.py", "python scripts/validate_evidence_binding.py examples/anonymized-production-style-example/agent-output.json", "python scripts/validate_evidence_binding.py examples/full-audit-example/agent-output.json", "python scripts/validate_specialist_depth.py --mutations", "python scripts/validate_capability_certification.py", "python scripts/run_security_mutation_checks.py"],
       "evidence_paths": ["schemas/agent-output.schema.json", "runtime/evidence_binding.py", "scripts/seo_pdf_report.py", "skills/specialist-depth-playbooks.md", "schemas/capability-certification-receipt.schema.json"],
       "close_policy": "CLOSE_ON_ACCEPTANCE",
       "blocked_by": null,

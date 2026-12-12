@@ -19,11 +19,13 @@ def test_system_doctor_is_deterministic_static_and_read_only(monkeypatch) -> Non
 
     monkeypatch.setattr(socket, "getaddrinfo", network_forbidden)
     monkeypatch.setattr(urllib.request, "urlopen", network_forbidden)
-    first = diagnose(ROOT, as_of=date(2026, 8, 2), python_version=(3, 13))
-    second = diagnose(ROOT, as_of=date(2026, 8, 2), python_version=(3, 13))
+    # The real registry must be checked at the current review boundary.
+    today = date.today()
+    first = diagnose(ROOT, as_of=today, python_version=(3, 13))
+    second = diagnose(ROOT, as_of=today, python_version=(3, 13))
 
     assert first == second
-    assert first["status"] == "PASS"
+    assert first["status"] == "PASS", [c for c in first["checks"] if c["status"] == "FAIL"]
     assert first["scope"] == "STATIC_LOCAL_ONLY"
     assert first["network_performed"] is False
     assert first["provider_authentication_performed"] is False
@@ -132,8 +134,8 @@ def test_system_doctor_cli_uses_canonical_json_envelope(monkeypatch) -> None:
         return diagnose(ROOT, as_of=as_of, python_version=(3, 13))
 
     monkeypatch.setattr("seoctl.doctor.diagnose", supported_diagnose)
-    payload, code = run(["system", "doctor", "--as-of", "2026-08-02"])
-    assert code == 0
+    payload, code = run(["system", "doctor"])
+    assert code == 0, [c for c in payload["data"]["checks"] if c["status"] == "FAIL"]
     assert payload["command"] == "system.doctor"
     assert payload["status"] == "ok"
     assert payload["data"]["status"] == "PASS"
