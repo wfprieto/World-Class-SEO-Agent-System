@@ -41,7 +41,7 @@ def verify(wheel: Path) -> None:
         _run([str(python), "-m", "seoctl", "knowledge", "validate"], cwd=root)
         doctor = json.loads(
             _output(
-                [str(python), "-m", "seoctl", "system", "doctor", "--as-of", "2026-08-02"],
+                [str(python), "-m", "seoctl", "system", "doctor"],
                 cwd=root,
             )
         )

@@ -13,10 +13,13 @@
         "https://developers.google.com/search/docs/crawling-indexing/301-redirects",
         "https://developers.google.com/search/docs/specialty/international/localized-versions",
         "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
-        "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        "https://developers.google.com/search/docs/appearance/core-web-vitals",
+        "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag",
+        "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+        "https://web.dev/articles/vitals"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "1f652a9e89abb97da357e13851ed48047771f3b2370f239a92807f2f8dc15eee"
+      "verified_at": "2026-12-10",
+      "content_sha256": "fffb64e19355a37f351935318a337d3be34b51af2a766db8bbe7ecc4a552fd75"
     },
     "content-and-ai-search": {
       "path": "knowledge/reference-packs/content-and-ai-search.md",
@@ -25,10 +28,12 @@
       "primary_sources": [
         "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
         "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
-        "https://developers.google.com/search/docs/appearance/ai-features"
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+        "https://support.google.com/webmasters/answer/16908024?hl=en",
+        "https://developers.google.com/search/docs/appearance/structured-data/organization"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "ec2d6c3dfef11f6f35d33338fb882a767cba2da6838c53dab9321f502b68310a"
+      "verified_at": "2026-12-10",
+      "content_sha256": "1b4a89842f353065f4dd2330f13191948346fc39846bf839e4f44f9c25cabb62"
     },
     "local-ecommerce-programmatic": {
       "path": "knowledge/reference-packs/local-ecommerce-programmatic.md",
@@ -37,10 +42,13 @@
       "primary_sources": [
         "https://developers.google.com/search/docs/specialty/ecommerce",
         "https://developers.google.com/search/docs/appearance/structured-data/local-business",
-        "https://developers.google.com/search/docs/essentials/spam-policies"
+        "https://developers.google.com/search/docs/essentials/spam-policies",
+        "https://support.google.com/business/answer/3038177",
+        "https://developers.google.com/search/docs/appearance/structured-data/product",
+        "https://developers.google.com/crawling/docs/faceted-navigation"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "aeb371a3c45133bf1eeff19646c04fea67b445dccbdd3107b4effae4a07b063c"
+      "verified_at": "2026-12-10",
+      "content_sha256": "18e64ded777ad4c744b490e4e1aea8abdfc59cae0366ff0b54d75897c1fbc7b2"
     },
     "authority-spam-privacy": {
       "path": "knowledge/reference-packs/authority-spam-privacy.md",
@@ -48,10 +56,12 @@
       "freshness_class": "quarterly",
       "primary_sources": [
         "https://developers.google.com/search/docs/essentials/spam-policies",
-        "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+        "https://developers.google.com/search/blog/2026/08/update-site-reputation-policy",
+        "https://support.google.com/analytics/answer/6366371?hl=en"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "2a5c9c33432779b6634a2d29cccd5df745ae5adac320c43950e1d5a52ab02955"
+      "verified_at": "2026-12-10",
+      "content_sha256": "0b054e3b37752fbc486c2ed60f0f6cce6a5f809d5697ef06a7a663b0c3fb0438"
     },
     "accessibility-media": {
       "path": "knowledge/reference-packs/accessibility-media.md",
@@ -71,10 +81,13 @@
       "primary_sources": [
         "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console",
         "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
-        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+        "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
+        "https://developers.google.com/search/docs/crawling-indexing/website-testing",
+        "https://support.google.com/webmasters/answer/16984139",
+        "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "caa9d886903aa9f55404cdc6ed47e93b3de2a99cf1a3ce50c1c8ce1e0a3156ab"
+      "verified_at": "2026-12-10",
+      "content_sha256": "648173494ee179799fd49a45ff678b8fca2c325705d87bd8b1f9b1ed06617494"
     },
     "technical-search-expanded": {
       "path": "knowledge/reference-packs/technical-search-expanded.md",
@@ -84,10 +97,11 @@
         "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics",
         "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
         "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview",
-        "https://developers.google.com/search/docs/appearance/core-web-vitals"
+        "https://developers.google.com/search/docs/appearance/core-web-vitals",
+        "https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "93056d953dd558cefe4f11ba17a2b24f7580875f57a51483a6c37925666d2f02"
+      "verified_at": "2026-12-10",
+      "content_sha256": "72ecc49a8ba0a36d9d12902d79e308bff34c99a0323c1b73b8cd29ad15bd33b9"
     },
     "content-quality-expanded": {
       "path": "knowledge/reference-packs/content-quality-expanded.md",
@@ -98,8 +112,8 @@
         "https://developers.google.com/search/docs/fundamentals/using-gen-ai-content",
         "https://developers.google.com/search/docs/essentials/spam-policies"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "22f9373ec86105281f9aa8c79c46d3c1929ba907a60e72bcecbccd9759afc8ce"
+      "verified_at": "2026-12-10",
+      "content_sha256": "435d096436fc1895bde2739be3b7f88a7ee4d2082f6679f351823529804b755b"
     },
     "local-maps-expanded": {
       "path": "knowledge/reference-packs/local-maps-expanded.md",
@@ -107,22 +121,28 @@
       "freshness_class": "quarterly",
       "primary_sources": [
         "https://support.google.com/business/answer/3038177",
-        "https://developers.google.com/search/docs/appearance/structured-data/local-business"
+        "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+        "https://support.google.com/business/answer/7091",
+        "https://support.google.com/contributionpolicy/answer/7400114",
+        "https://developers.google.com/search/docs/appearance/structured-data/review-snippet"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "eca2fcf4ad2084bce4b6c74ccbb0189509481455c94aa085279bcdcdba1af838"
+      "verified_at": "2026-12-10",
+      "content_sha256": "6fc73de35f9b86170cf2635574380af7a80cde8b734fb9313bd4939f10600e2f"
     },
     "ai-search-geo-expanded": {
       "path": "knowledge/reference-packs/ai-search-geo-expanded.md",
       "owner": "GEO / AIO Optimization Agent",
       "freshness_class": "quarterly",
       "primary_sources": [
-        "https://developers.google.com/search/docs/appearance/ai-features",
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
         "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
-        "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data"
+        "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
+        "https://support.google.com/webmasters/answer/16908024?hl=en",
+        "https://developers.google.com/search/docs/fundamentals/gen-ai-controls",
+        "https://support.google.com/webmasters/answer/16984139"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "b87cb4da61ea974565a7f2c25896490c67fd686aa1e2dfbe4e9ee29cb739e723"
+      "verified_at": "2026-12-10",
+      "content_sha256": "b8f4de30db8f3a98e99f74ffd2611a7a2e32d310f62f2b669fc8bebb4937a0af"
     },
     "international-hreflang-expanded": {
       "path": "knowledge/reference-packs/international-hreflang-expanded.md",
@@ -130,10 +150,11 @@
       "freshness_class": "quarterly",
       "primary_sources": [
         "https://developers.google.com/search/docs/specialty/international/localized-versions",
-        "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls"
+        "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
+        "https://developers.google.com/search/docs/specialty/international/managing-multi-regional-sites"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "c226cd41974b548f58ae3eaf16d440f0f885122abd4f79a59d4a0d0960c6653d"
+      "verified_at": "2026-12-10",
+      "content_sha256": "85ef3afb4ec16b1654277c7947ef751839b119a3508c7c9f8aa1159e16f67857"
     },
     "sxo-cro-expanded": {
       "path": "knowledge/reference-packs/sxo-cro-expanded.md",
@@ -142,10 +163,12 @@
       "primary_sources": [
         "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
         "https://developers.google.com/search/docs/monitor-debug/google-analytics-search-console",
-        "https://www.w3.org/WAI/standards-guidelines/wcag/"
+        "https://www.w3.org/WAI/standards-guidelines/wcag/",
+        "https://developers.google.com/search/docs/crawling-indexing/website-testing",
+        "https://www.w3.org/WAI/test-evaluate/preliminary/"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "4920adde6d46a1e4f493ae23ba21669a9a68bde34ee886da5b95060e5144ff1e"
+      "verified_at": "2026-12-10",
+      "content_sha256": "1cd2f64e8be93d1cfeee0a21c53eecd7e9c22776785e253afc8a5927fdeca0e9"
     },
     "backlink-authority-expanded": {
       "path": "knowledge/reference-packs/backlink-authority-expanded.md",
@@ -153,10 +176,13 @@
       "freshness_class": "quarterly",
       "primary_sources": [
         "https://developers.google.com/search/docs/essentials/spam-policies",
-        "https://developers.google.com/search/docs/fundamentals/creating-helpful-content"
+        "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+        "https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links",
+        "https://support.google.com/webmasters/answer/2648487?hl=en",
+        "https://developers.google.com/search/docs/fundamentals/third-party-seo"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "cda06bee61132a6418309a98fdcc0b33470bacdde19c9986004716f207cdfdc7"
+      "verified_at": "2026-12-10",
+      "content_sha256": "140a8dc3739c968e5956af92ed006a442bb230a2399ab574d6ca23b643fffa75"
     },
     "ecommerce-programmatic-expanded": {
       "path": "knowledge/reference-packs/ecommerce-programmatic-expanded.md",
@@ -165,10 +191,16 @@
       "primary_sources": [
         "https://developers.google.com/search/docs/specialty/ecommerce",
         "https://developers.google.com/search/docs/appearance/structured-data/product",
-        "https://developers.google.com/search/docs/essentials/spam-policies"
+        "https://developers.google.com/search/docs/essentials/spam-policies",
+        "https://developers.google.com/search/docs/appearance/structured-data/product-variants",
+        "https://developers.google.com/search/docs/specialty/ecommerce/help-google-understand-your-ecommerce-site-structure",
+        "https://developers.google.com/search/docs/specialty/ecommerce/pagination-and-incremental-page-loading",
+        "https://developers.google.com/search/docs/appearance/structured-data/merchant-listing",
+        "https://developers.google.com/search/docs/appearance/structured-data/return-policy",
+        "https://developers.google.com/search/docs/appearance/structured-data/product-snippet"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "f42c3b4cbc84864f9d4f65b72f6d9eb01ad539c9e93b97fb425679adea77c0e0"
+      "verified_at": "2026-12-10",
+      "content_sha256": "647fb5e078c6c8ce0dcc0d15e1e7e7f976a52a5d20871bda2d74a70095189e98"
     },
     "google-apis-expanded": {
       "path": "knowledge/reference-packs/google-apis-expanded.md",
@@ -177,10 +209,14 @@
       "primary_sources": [
         "https://developers.google.com/webmaster-tools/v1/searchanalytics/query",
         "https://developers.google.com/analytics/devguides/reporting/data/v1",
-        "https://developers.google.com/speed/docs/insights/v5/get-started"
+        "https://developers.google.com/speed/docs/insights/v5/get-started",
+        "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+        "https://developers.google.com/analytics/devguides/reporting/data/v1/rest/v1beta/ResponseMetaData",
+        "https://developers.google.com/analytics/devguides/reporting/data/v1/quotas",
+        "https://developer.chrome.com/docs/crux/api"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "20e5ae4ecad6026ed27258d5fa74390988985a48a6d9d5485750dfcc9e455f8f"
+      "verified_at": "2026-12-10",
+      "content_sha256": "0038af6dec1529937d14e36178a5519183a1eb4bb1ce668a2b6493cb10655386"
     },
     "schema-rich-results-expanded": {
       "path": "knowledge/reference-packs/schema-rich-results-expanded.md",
@@ -189,10 +225,13 @@
       "primary_sources": [
         "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
         "https://developers.google.com/search/docs/appearance/structured-data/search-gallery",
-        "https://developers.google.com/search/docs/appearance/structured-data/sd-policies"
+        "https://developers.google.com/search/docs/appearance/structured-data/sd-policies",
+        "https://developers.google.com/search/docs/appearance/structured-data/review-snippet",
+        "https://developers.google.com/search/updates",
+        "https://schema.org/FAQPage"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "4ee96c9fec5ccf90bd144df4ad72e946b9d3e8995fa156117ce47e07c44dd2d5"
+      "verified_at": "2026-12-10",
+      "content_sha256": "e7ae9c2b3669a4b18226e0b85b18b1f22510eb22e1db4d93627c2fc91a966b94"
     },
     "head-metadata-expanded": {
       "path": "knowledge/reference-packs/head-metadata-expanded.md",
@@ -202,24 +241,26 @@
         "https://developers.google.com/search/docs/appearance/title-link",
         "https://developers.google.com/search/docs/appearance/snippet",
         "https://developers.google.com/search/docs/crawling-indexing/consolidate-duplicate-urls",
-        "https://developer.mozilla.org/en-US/docs/Web/HTML/Viewport_meta_tag",
-        "https://ogp.me/"
+        "https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/meta/name/viewport",
+        "https://ogp.me/",
+        "https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "cec54a5fe8e9c379aac01317a5cb2e7b18e06d6ce8a7d2d42b1722baa747afb4"
+      "verified_at": "2026-12-10",
+      "content_sha256": "c8b47cf19f0af91f18097a2661f691e29ebe0f89117bbd857a870aa882e52a41"
     },
     "geo-aeo-sro-expanded": {
       "path": "knowledge/reference-packs/geo-aeo-sro-expanded.md",
       "owner": "GEO / AIO Optimization Agent",
       "freshness_class": "quarterly",
       "primary_sources": [
-        "https://developers.google.com/search/docs/appearance/ai-features",
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
         "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
-        "https://help.openai.com/en/articles/12627856-publishers-and-developers-faq",
-        "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"
+        "https://developers.openai.com/api/docs/bots",
+        "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+        "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "1e60d796d441653d3f58e470c9f78156b1f24813147825a007ef1920c0e65fb1"
+      "verified_at": "2026-12-10",
+      "content_sha256": "ec029bc1761e70c4492eeddc5dbed1976ed963eceace071a3c75ca41089aaabe"
     },
     "legacy-checklist-triage": {
       "path": "knowledge/reference-packs/legacy-checklist-triage.md",
@@ -229,23 +270,27 @@
         "https://developers.google.com/search/docs/fundamentals/seo-starter-guide",
         "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
         "https://developers.google.com/search/docs/essentials/spam-policies",
-        "https://www.w3.org/WAI/standards-guidelines/wcag/"
+        "https://www.w3.org/WAI/standards-guidelines/wcag/",
+        "https://developers.google.com/search/docs/fundamentals/third-party-seo",
+        "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "0e4ba0f8a9af2dba7311fe2e49da6f3a07681027e887a74a322a3745386a7b7e"
+      "verified_at": "2026-12-10",
+      "content_sha256": "7e247c6c5f300ffcc6ea66df59a97c6eb8d0b5534b0a3f43ed47edf7b5cbc95b"
     },
     "crawl-budget-logfile-expanded": {
       "path": "knowledge/reference-packs/crawl-budget-logfile-expanded.md",
       "owner": "SEO Diagnostic Infrastructure Agent",
       "freshness_class": "quarterly",
       "primary_sources": [
-        "https://developers.google.com/search/docs/crawling-indexing/large-site-managing-crawl-budget",
+        "https://developers.google.com/crawling/docs/crawl-budget",
         "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
         "https://developers.google.com/search/docs/monitor-debug/search-console-start",
-        "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops"
+        "https://developers.google.com/search/docs/monitor-debug/debugging-search-traffic-drops",
+        "https://developers.google.com/crawling/docs/crawlers-fetchers/verify-google-requests",
+        "https://developers.google.com/search/docs/crawling-indexing/troubleshoot-crawling-errors"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "230e015db701ee1bb84b7f89b51b9183ac0550794fe65efae6c3b9d2acf4d51d"
+      "verified_at": "2026-12-10",
+      "content_sha256": "6bec2b238650dd3bb2415324f2affb997a8abfea8cd723b7b2d34a36200df27c"
     },
     "framework-seo-implementation-expanded": {
       "path": "knowledge/reference-packs/framework-seo-implementation-expanded.md",
@@ -256,10 +301,12 @@
         "https://developers.google.com/search/docs/appearance/structured-data/intro-structured-data",
         "https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview",
         "https://developers.google.com/search/docs/crawling-indexing/robots/intro",
-        "https://developers.google.com/search/apis/indexing-api/v3/quickstart"
+        "https://developers.google.com/search/apis/indexing-api/v3/quickstart",
+        "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap",
+        "https://developers.google.com/search/docs/crawling-indexing/sitemaps/large-sitemaps"
       ],
-      "verified_at": "2026-07-12",
-      "content_sha256": "ab37ca98112bbfa666c0d3562caa5e9cb383022a4a123a644ebb453b0638d107"
+      "verified_at": "2026-12-10",
+      "content_sha256": "8401dc5e3a948861a4e8d64ff2d548feb67cfdd021958084b2503d258da7e15a"
     }
   },
   "entries": [

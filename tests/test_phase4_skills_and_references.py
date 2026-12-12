@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import json
-from datetime import date
 from pathlib import Path
 
 import pytest
@@ -67,7 +66,7 @@ def test_runtime_loads_package_document_without_replacing_grouped_context():
 def test_reference_registry_is_current_and_complete():
     r = _json("knowledge/reference-registry.json")
     assert len(r["entries"]) >= len(r["packs"])
-    assert validate_references(as_of=date(2026, 7, 12)) == []
+    assert validate_references() == []
 
 
 def test_prompt_manifest_has_no_orphans_and_composes_deterministically():

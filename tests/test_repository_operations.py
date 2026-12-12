@@ -4,7 +4,7 @@ import copy
 import json
 import shutil
 from collections.abc import Callable
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 from typing import Any
 
@@ -44,9 +44,17 @@ def test_repository_operations_contract_is_valid() -> None:
 
 
 def test_next_action_due_is_valid_on_date_and_overdue_after() -> None:
-    assert validate(as_of=date(2026, 11, 29)) == []
-    errors = validate(as_of=date(2026, 11, 30))
-    assert any("next_action_due is overdue" in error for error in errors)
+    # A legitimate renewal must not invalidate this boundary test.
+    contract = json.loads((ROOT / "governance/repository-operations.json").read_text(encoding="utf-8"))
+    paths = contract["critical_paths"]
+    first_due = min(date.fromisoformat(row["next_action_due"]) for row in paths)
+    assert validate(as_of=first_due) == []
+    errors = validate(as_of=first_due + timedelta(days=1))
+    expected = [
+        f"{row['id']} next_action_due is overdue: {first_due}"
+        for row in paths if row["next_action_due"] == first_due.isoformat()
+    ]
+    assert expected and sorted(errors) == sorted(expected)
 
 
 def test_contract_requires_exactly_seven_canonical_paths(tmp_path: Path) -> None:
